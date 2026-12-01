@@ -32627,6 +32627,62 @@
       "title_key": "в дубае открывается новый hookahplace и два дня там всё будет бесплатно",
       "url": "https://t.me/dubai_pike/9579",
       "item_id": "6293c727556f331976b4c5e603c45f044fcd6f8a"
+    },
+    "785c161f5b793158746f56ed2c13e565dd83b820": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "uae property market holds firm as foreign investors eye 2027 rebound",
+      "url": "https://www.zawya.com/en/projects/uae-property-market-holds-firm-as-foreign-investors-eye-2027-rebound-2621767",
+      "item_id": "67044874901a82e498824a9e92781c2a2378b34d"
+    },
+    "4dfb21d52ad85f1f3c8f9cf83acc86d683ae224e": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "qatar based dukhan bank mandates 500mln 5 year sukuk ipts at 145bps area",
+      "url": "https://www.zawya.com/en/economy/qatar-based-dukhan-bank-mandates-500mln-5-year-sukuk-ipts-at-145bps-area-2621908",
+      "item_id": "f0553371c60e16b988387b7abfe3213f468e06e5"
+    },
+    "6c09e44aa18dfbbad3764003332f37f16f1d488c": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "dubai holding community management to unveil transformed al ittihad park on eid al etihad",
+      "url": "https://www.zawya.com/en/press-release/companies-news/dubai-holding-community-management-to-unveil-transformed-al-ittihad-park-on-eid-al-etihad-2650573",
+      "item_id": "cc8ee14a52ff21f176e38abc7e9d4d68fcf08375"
+    },
+    "a82c85116f5948d79e3c9e12cb611899e2fa7864": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "ziina raises us 52mln series b from leading u s investors following 18x revenue growth",
+      "url": "https://www.zawya.com/en/press-release/ziina-raises-us52mln-series-b-from-leading-u.s.-investors-following-18x-revenue-growth-2621861",
+      "item_id": "ccf8f7313e8c65309ce9b3902f607aaa2bcf6ce2"
+    },
+    "0f073ca5edf39d3b3f2bc0b275fafc848c4b70f8": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae cuts industrial transactions from days to minutes ai tools simplify procedures cut paperwork and save 14 600 working hours annually 5 m read",
+      "url": "https://gulfnews.com/business/uae-uses-ai-to-cut-industrial-transactions-from-five-days-to-five-minutes-1.500766766",
+      "item_id": "cd5dc519b343e0e59e4424cf55da0830e38006c4"
+    },
+    "6f85eb41a211398f4de71d60ba1278c1b1c83077": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "yas marina gears up for four days of race weekend fun 2 m read",
+      "url": "https://gulfnews.com/sport/motorsport/yas-marina-brings-four-days-of-cars-art-and-entertainment-for-race-weekend-1.500766759",
+      "item_id": "4b7a243148ca8a75f6f532ff37f7197235354ed1"
+    },
+    "d6dd4429f70e7ce0a8fdb6fb0cfc93a73e7d4d0f": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "600 vehicle parade to mark uae s national month 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/600-vehicle-parade-to-mark-uaes-national-month-in-downtown-dubai-1.500766743",
+      "item_id": "af8b21f851d24dcf8c32dbfc47390b7604cd9a9a"
+    },
+    "b1beff4f8377790a0ca7cd60ac377c035d055546": {
+      "first_seen_at": "2026-12-01T00:51:00.420761+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "eid al etihad dubai announces 3 days of free parking 2 m read",
+      "url": "https://gulfnews.com/living-in-uae/transport/eid-al-etihad-dubai-announces-three-days-of-free-public-parking-1.500766723",
+      "item_id": "5ec5bfdc1a0e604def997913d74a68ff15097966"
     }
   }
 }

@@ -1,125 +1,6 @@
 {
   "version": 1,
   "items": {
-    "95877b1d96cca73c6426803ef639109ececbbff0": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "property_finder_blog",
-      "title_key": "20a bus route in dubai stops and commuter tips",
-      "url": "https://www.propertyfinder.ae/blog/20a-bus-route-in-dubai",
-      "item_id": "9d340e588e3e6dc9bfc778ea5c6dfa01240c3757"
-    },
-    "724660a391d392e27f38fb4cc8d33126b983a950": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "us israel iran war key updates for uae residents today catch up on today s regional developments and check the latest flight schedules 21m ago 4 m read",
-      "url": "https://gulfnews.com/uae/us-israel-iran-war-what-uae-residents-need-to-know-today-october-24-2026-1.500722388",
-      "item_id": "6e42507586dc8325f241848ad82aeab5c2541c92"
-    },
-    "5d3260ca07ed6f3a397666bef7d6c50e2d3cc49e": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "sheikh saud visits china meets emirati students 35m ago 2 m read",
-      "url": "https://gulfnews.com/uae/government/ras-al-khaimah-ruler-visits-fuzhou-university-cultural-historical-landmarks-in-china-1.500722289",
-      "item_id": "1d76b9bfe2b7d4968dd70c020be72479b710e7f4"
-    },
-    "75d22a6be658ee940a7bf22a8f3a3565e4d901f3": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "how dubai set this indian expat on his global career 40m ago 4 m read",
-      "url": "https://gulfnews.com/uae/people/from-karama-to-la-how-uae-opened-doors-to-a-global-music-career-for-this-indian-expat-1.500722359",
-      "item_id": "bd2b71a5fbf6402f165568648e83353473f08dc5"
-    },
-    "c35b4de1bc472638bb81c23c04e4fd14d26b4e3e": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae president sends condolences over karak attack 48m ago 1 m read",
-      "url": "https://gulfnews.com/uae/government/uae-president-offers-condolences-to-jordan-over-church-attack-in-karak-1.500722375",
-      "item_id": "b42518c8d9138bbf3518da92a43626af2a60cecf"
-    },
-    "f036ed4b7a215ef85bc6ed606896e469e64586ea": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai police urge caution over easy money job offers 1h ago 2 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubai-police-warn-of-fake-part-time-job-offers-targeting-uae-jobseekers-1.500722324",
-      "item_id": "6a2e69690926f8affb87207a7cb24d25efa685bd"
-    },
-    "7a7673d6ac655ba581a24038b48918ebe0b89f3b": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dh100 000 fine jail for spreading fake news in uae 1h ago 2 m read",
-      "url": "https://gulfnews.com/uae/sharjah-police-warn-of-dh100000-fine-jail-for-spreading-fake-news-1.500722290",
-      "item_id": "a05bd7b37f732ec6f49a5dd3b5da599a2e54b2e7"
-    },
-    "21eaf3cab4f0ccbdf02bb36f712708f7c80163e9": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "rain hits masafi uae issues strong winds warning 1 m read",
-      "url": "https://gulfnews.com/uae/weather/rain-hits-masafi-with-uae-issuing-weather-alert-for-winds-of-up-to-45kmh-1.500722236",
-      "item_id": "8a798a6bd82de9c4d44ecfc6c31b171cdb0f2c9d"
-    },
-    "0eadb962cddf4fac33666463f39a0abcef5c4a8a": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai s the view at palm jumeirah unveils glass ledges 2 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubais-iconic-the-view-palm-jumeirah-unveils-glass-ledges-1.500721682",
-      "item_id": "ad95b95a2176dbf53590b7b64c41d0eb28de9e38"
-    },
-    "63263d4dd8eac7ed38426db25d5d91eb6e7f1cfd": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "how much will gold jewellery cost this diwali in uae 5 m read",
-      "url": "https://gulfnews.com/business/uae-gold-prices-how-much-will-jewellery-cost-this-diwali-1.500722213",
-      "item_id": "0120871e181912bf56b08ae20783845ec9b8773f"
-    },
-    "dc4bb0062089266d1736c9cdeb47f9533ac8c9f0": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae steps up efforts to protect children online 6 m read",
-      "url": "https://gulfnews.com/uae/government/uae-steps-up-efforts-to-protect-children-from-online-threats-1.500722198",
-      "item_id": "7d508f1234f99ae26c71cfa00dc3000a35546119"
-    },
-    "44096a9364ba93d483ece54e3ec666465c748e0f": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai marks new world records with giant gold earrings 4 m read",
-      "url": "https://gulfnews.com/business/dubai-marks-two-new-guinness-world-records-with-giant-gold-earrings-1.500722130",
-      "item_id": "f7890b797d5d09a99aebd9d3a9e0646de8bd99b3"
-    },
-    "3ad7f0f9a7ac5e151c5d0a350a72cb6fc7c17bc6": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "update ras al khaimah closes all beaches until further notice 1 m read",
-      "url": "https://gulfnews.com/uae/ras-al-khaimah-closes-all-public-beaches-until-further-notice-1.500722108",
-      "item_id": "43b5194fee344e2cc96bec940f3ca12c60d4c695"
-    },
-    "d909ccd3528a1e897f12cf35e8699bbec9327c8e": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "arab reading challenge draws 40 million students 5 m read",
-      "url": "https://gulfnews.com/uae/education/dubai-to-crown-arab-reading-challenge-winners-from-record-40-million-students-1.500722103",
-      "item_id": "3663a3f535fb275749cf50c67afb3472def84591"
-    },
-    "f559583c5af38350998a24ad8fbdb8bbc0800021": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в аэропорту абу даби провели масштабные учения по чрезвычайным ситуациям",
-      "url": "https://t.me/dubai_media/5737",
-      "item_id": "29741c496396a7fdb8d8b8a18afb57150c21e734"
-    },
-    "730b636a00ce8dfa4654f4e95b120b7c0c5695f0": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "в дубае напомнили о штрафах для пешеходов",
-      "url": "https://t.me/dubaihighlights/6374",
-      "item_id": "3b83987ed526ee0fbb4dde7cba6d703d19d61dba"
-    },
-    "aef184c424100d33cbc45f03749a3dda0bb31d99": {
-      "first_seen_at": "2026-10-24T15:16:06.800437+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "пляж аль хамрия временно закрыт в качестве меры предосторожности после разлива нефти у побережья умм эль кувейна власти",
-      "url": "https://t.me/dubaihighlights/6373",
-      "item_id": "a41f73dad74304851f947997840ee15b68e5eda8"
-    },
     "1d3223a3fb8a40a01e449127b25782c8a303ee4e": {
       "first_seen_at": "2026-10-25T08:07:32.781871+00:00",
       "source_id": "zawya_real_estate",
@@ -31395,6 +31276,160 @@
       "title_key": "напиток года",
       "url": "https://t.me/dubai_pike/9676",
       "item_id": "7446547e9983bdd5e4fa80234ea7e09ab2a7e521"
+    },
+    "3a641816b9e0ceb21f430c0c4b6a76f4f57e65c8": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "dib s buyout of eib set to cut reliance on high cost funding",
+      "url": "https://www.zawya.com/en/economy/equities/dibs-buyout-of-eib-set-to-cut-reliance-on-high-cost-funding-2857375",
+      "item_id": "09f36c02260d25fef8ecac521c84130d63c872fc"
+    },
+    "76ee1dfebbd26d4771e54d3a94e12e7bddfd0fa2": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "abu dhabi rak explore new electric seaglider sea links 5 party agreement to assess potential routes operating locations and safety requirements just now 2 m read",
+      "url": "https://gulfnews.com/living-in-uae/transport/abu-dhabi-ras-al-khaimah-explore-high-speed-electric-seaglider-transport-link-1.500776202",
+      "item_id": "f7828b822467c73fa6a6f99f1a5abc376d975646"
+    },
+    "2377cccb287e8cfb583fec027e87aa5cc23c35b3": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae president receives president of belarus 44m ago 2 m read",
+      "url": "https://gulfnews.com/uae/government/uae-president-receives-president-of-belarus-3-1.500776208",
+      "item_id": "c7cccc1f624cfddd5b690180730c68f9d1e703d0"
+    },
+    "9d05350f1dcead2781e1dcc663c08bc3146c7975": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai unveils 14 ai innovations at gitex 2026 44m ago 5 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-gdrfa-unveils-14-ai-innovations-at-gitex-2026-1.500776194",
+      "item_id": "475c53c41c23663a1f3801637fe841f14e7697a5"
+    },
+    "2ca412e6d0a6d97a75ca0ec904716eba49ae1807": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae and kazakhstan presidents discuss bilateral ties 48m ago 2 m read",
+      "url": "https://gulfnews.com/uae/government/uae-and-kazakhstan-presidents-discuss-bilateral-ties-1.500776204",
+      "item_id": "f2a3f14a4d368cb934de25dcd9dbd6c44237f04e"
+    },
+    "e0b9f48ab255af548a94bffb08087d860adde1ef": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae president meets un secretary general in abu dhabi 51m ago 1 m read",
+      "url": "https://gulfnews.com/uae/government/uae-president-receives-un-secretary-general-in-abu-dhabi-1.500776216",
+      "item_id": "8a7ccc4035aa1a94993eec548e014913e0a3e3c3"
+    },
+    "23f15868166f4a56ee60d54d9d13b8e00a168bdf": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae president receives prime minister of qatar 56m ago 1 m read",
+      "url": "https://gulfnews.com/uae/government/uae-president-receives-prime-minister-of-qatar-1.500776195",
+      "item_id": "bf7715c3f8feeac6309d8ea24bbe79b9e024947c"
+    },
+    "2ac43145a52f3e66cf501ee19ce08d7abf4f7e44": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "auh culture summit explores creativity in the age of ai 1h ago 6 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/at-culture-summit-abu-dhabi-2026-culture-creativity-and-ai-shape-conversations-1.500776162",
+      "item_id": "90a64c616a4e11c26b980d357b8a091eaf2ebe28"
+    },
+    "f67131c9c238e2ed9554302d199f23fc055fe588": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "ras al khaimah targets 2027 launch of air taxi services 1h ago 2 m read",
+      "url": "https://gulfnews.com/living-in-uae/transport/ras-al-khaimah-plans-electric-air-taxi-services-linking-al-marjan-island-and-jebel-jais-in-2027-1.500776188",
+      "item_id": "c82be74506335fcde516bbaf821d90a13edc7cca"
+    },
+    "c294108bfb630ae9e800013cde70d69c03e5ab42": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "guggenheim abu dhabi opens ahead of public debut 1h ago 4 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/sheikh-khaled-officially-opens-guggenheim-abu-dhabi-museum-1.500776157",
+      "item_id": "1512ae2ffe97d17147d6172664fe891d58adc996"
+    },
+    "21cbf5538ac4b3aeb1d5136135eb06ffb2a9ef61": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai police use ai to track traffic violation hotspots 3 m read",
+      "url": "https://gulfnews.com/uae/dubai/gitex-2026-where-are-traffic-violations-highest-in-dubai-ai-finds-out-1.500775917",
+      "item_id": "e649621d6997de16d9c66a52faa8ecdc75cb0ade"
+    },
+    "a0f25a7213d83760432d387d2beedc42071cdc1c": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai s salik expands into new digital payment services 2 m read",
+      "url": "https://gulfnews.com/living-in-uae/transport/beyond-toll-gates-salik-expands-into-parking-valet-and-digital-payments-1.500776024",
+      "item_id": "938d360d493cf0a6e7e4ce5c67b2a36854cca3c0"
+    },
+    "206eaadd2f7cfac9ab0b812d80a58ebc01b6dbd6": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai s 40 film and tv rebates who can apply and how 4 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-offers-40-rebates-on-film-and-tv-production-who-can-apply-and-how-it-works-1.500775983",
+      "item_id": "56ee4e9ad6e57d5fab75f93339803ab6649e8df4"
+    },
+    "e82c077d61185b48c372ba2c97ef8b2dd00669a6": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae condemns iran attack on qatari lng tanker umm salal 2 m read",
+      "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003",
+      "item_id": "c2db4c59c51af0d2d6fb980c4c987957304f5372"
+    },
+    "c77defe10fea4f06e3f2dbea17958a1f47178a25": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "uae weather update more rain strong winds and cooler temperatures on the horizon",
+      "url": "https://whatson.ae/2026/12/uae-weather-rain-winds-cooler-temperatures",
+      "item_id": "98b74919ec61d5897ee36997075ca6d3b9a32404"
+    },
+    "9e078ec42686202f5056e05c07512edb2a21e1f5": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "dubai_edited_rss_hub",
+      "title_key": "cirque de cuisine candyland returns to atlantis the palm on 11 december",
+      "url": "https://dubaiedited.ae/cirque-de-cuisine-candyland-returns-to-atlantis-the-palm-on-11-december",
+      "item_id": "1e00f9787eb7b28ba021245584c01c0984657b90"
+    },
+    "25e2345f939eaab998ed37db8026f76b6a1af8f4": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "dubai_edited_rss_hub",
+      "title_key": "al jubail winter festival runs until 13 december in sharjah al dhaid and kalba",
+      "url": "https://dubaiedited.ae/al-jubail-winter-festival-runs-until-13-december-in-sharjah-al-dhaid-and-kalba",
+      "item_id": "366fc1248c3b7fe255296e89d4125cda50676aee"
+    },
+    "00f0e85c0cdc397209430a4da4fa43a94b808e1a": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "товарооборот россии и оаэ вырос более чем на 56",
+      "url": "https://t.me/russianemiratesnews/29115",
+      "item_id": "45523c498ba60e15b85a7b613490433affa2e692"
+    },
+    "bb935e31cd9e867d19425125e43c518825f54f42": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "tg_dubai_zdorovo",
+      "title_key": "74 кг в год столько домашних пищевых отходов приходится на одного жителя оаэ",
+      "url": "https://t.me/dubai_zdorovo/7169",
+      "item_id": "db62ecc52f63d4e2e9c461514d42af5412165305"
+    },
+    "f83446e871c76dfcdf6f30f329da65eb9e37feaf": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "bolt запустила в дубае аренду автомобилей от 1 месяца без депозита",
+      "url": "https://t.me/dubai_media/6115",
+      "item_id": "43b40141c95826d163b2391f3dde6e6aaef88784"
+    },
+    "90225d39edddf06f3d188c35a17770049a0836d8": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "tg_dubai_pike",
+      "title_key": "хорошая новость года",
+      "url": "https://t.me/dubai_pike/9690",
+      "item_id": "cc6939258c5b4ee5e41ce63f8352edc4caa2997e"
+    },
+    "a721c4515f87026f1b6c8a91a864f2c38f68ea6c": {
+      "first_seen_at": "2026-12-08T20:08:51.515680+00:00",
+      "source_id": "tg_dubai_pike",
+      "title_key": "неожиданный опыт года",
+      "url": "https://t.me/dubai_pike/9683",
+      "item_id": "251e575ebf91dbdf07ce84ddc768a382328d4013"
     }
   }
 }

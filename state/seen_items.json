@@ -1,146 +1,6 @@
 {
   "version": 1,
   "items": {
-    "975bd637c9538dd6f495576e08fd388f9b58f854": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "saudi aramco to store crude oil in singapore s jurong rock caverns",
-      "url": "https://www.zawya.com/en/projects/saudi-aramco-to-store-crude-oil-in-singapores-jurong-rock-caverns-1850870",
-      "item_id": "f4702ac060133978e06613e885560216f8c4de35"
-    },
-    "418b3a066b445d46f9910526f44df8939261e1e1": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "qatarenergy signs deals to buy up to 4mln tonnes of us lng annually",
-      "url": "https://www.zawya.com/en/business/oil-gas/qatarenergy-signs-deals-to-buy-up-to-4mln-tonnes-of-us-lng-annually-1850057",
-      "item_id": "d9a56f0a9cf11563146236d167672936392a1e9c"
-    },
-    "3a75cb0227d1f192b173e47db32b801000226802": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "property_finder_blog",
-      "title_key": "the 404 bus in abu dhabi a commuter s guide 2026",
-      "url": "https://www.propertyfinder.ae/blog/404-bus-route-abu-dhabi",
-      "item_id": "9edd2eba47d2f7335b4e19796e0223a4f3db9248"
-    },
-    "e6a191b4d40ad5f22671659c5bd87777f419c936": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "edge buys controlling stake in italian engine maker cmd edge plans to boost cmd production and research with drone engines an immediate priority 19m ago 3 m read",
-      "url": "https://gulfnews.com/uae/edge-acquires-controlling-stake-in-italys-cmd-to-expand-european-manufacturing-1.500724619",
-      "item_id": "398abafcd0e788f92c5de6e14f5c8581f8f12b18"
-    },
-    "2935345e6484546968d99f697906f1221d9641bb": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "nobody agrees on what counts as cold in the uae 2h ago 4 m read",
-      "url": "https://gulfnews.com/lifestyle/nobody-agrees-on-what-counts-as-cold-in-the-uae-1.500723611",
-      "item_id": "08324aa71dffc91a74fcf238755020d3028947c2"
-    },
-    "5c374da6169cc2c659f2eedfcaf5e8dc38bde535": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae airport seat capacity rose 23 from june to october 2h ago 3 m read",
-      "url": "https://gulfnews.com/business/aviation/uae-airport-seat-capacity-rises-23-to-72-million-ahead-of-winter-travel-season-1.500724445",
-      "item_id": "ce35a622b1d91078a5102aef46e33d026dd34242"
-    },
-    "e7f2d8441b4968fd76bc07f3c86ced1fc06088a6": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai ai campus targets 1 000 firms 5 000 jobs by 2030 5 m read",
-      "url": "https://gulfnews.com/uae/hamdan-bin-mohammed-approves-plan-to-attract-over-1000-ai-firms-and-create-5000-plus-jobs-by-2030-1.500724404",
-      "item_id": "6d7b8b7822f4d6365037fbc2fb53f938f7edc2ac"
-    },
-    "1451a4b97e1c6bf4a5febc0e878a7d6f3ac17b79": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "middle east conflict key updates for uae residents 2 m read",
-      "url": "https://gulfnews.com/uae/middle-east-conflict-what-uae-residents-need-to-know-tonight-on-iran-talks-saudi-flights-1.500724349",
-      "item_id": "6798d4b916238b650e6144c121f7b62543701116"
-    },
-    "98ffea68bdec75200b799c3c242cba5b3f3fbce3": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "sustainability excellence awards back for 2nd edition 3 m read",
-      "url": "https://gulfnews.com/uae/sustainability-excellence-awards-return-for-landmark-second-edition-at-museum-of-the-future-1.500601906",
-      "item_id": "b2980fc0b963ecaae70560bc36a123c889a0bfd6"
-    },
-    "688e59c09ad83448d1746a49660559d8aa3dd66a": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "taking a flight to uae 20 items you should never pack 6 m read",
-      "url": "https://gulfnews.com/uae/dubai/taking-a-flight-to-uae-20-items-you-should-never-pack-1.500724305",
-      "item_id": "711379b153e02d9765f5b9080b12913ae1a6f9a6"
-    },
-    "77a54c080b4389b664a8ec18df21d8593eda3d7a": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "abu dhabi is getting ready for fadel chaker 4 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/maool-ensak-maool-abu-dhabi-is-getting-ready-for-fadel-chaker-1.500724140",
-      "item_id": "b75210f54b49b5d245caf567d44ce449914ddfe1"
-    },
-    "608c76a469d56d160e5f5bb7cec8db9e6b6f77c7": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai s bb plate fever rages as cc44 fetches dh6 721m 2 m read",
-      "url": "https://gulfnews.com/uae/dubais-bb-plate-fever-three-number-plates-fetch-dh1353m-while-cc44-leads-auction-at-dh672m-1.500724267",
-      "item_id": "088974fbe706089bd0fcf31d60dd3fef49d22838"
-    },
-    "0ffa2c5f3c950673a1ab5e8e00a83237fea01f68": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "abu dhabi steps up efforts to strengthen family bonds 2 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-expands-family-awareness-programmes-during-year-of-the-family-2026-1.500724252",
-      "item_id": "bc01f940ba81a5398f8572f46f6597537583de62"
-    },
-    "5d44da1b2a68800b979d0ae580baeeb3e7787cea": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai café exposes ai generated food delivery scam 2 m read",
-      "url": "https://gulfnews.com/uae/dubai-cafe-ai-generated-photo-food-delivery-refund-claim-1.500724167",
-      "item_id": "0f2a67ecd56d7fd56ed2a1c4845832a16ef32d07"
-    },
-    "5eb7819296bb324f9bbf4e3e4a412085e826eed9": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "a historic opportunity to reshape un leadership 5 m read",
-      "url": "https://gulfnews.com/opinion/op-eds/a-historic-opportunity-to-reshape-un-leadership-1.500724206",
-      "item_id": "7b62602c2d29614b311ef81cdc0f33a366ee2fae"
-    },
-    "00c19f44c44a348ad73a47a41b4153607ab55d2a": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "when does winter start in the uae date and what to do 5 m read",
-      "url": "https://gulfnews.com/uae/weather/uae-winter-2026-when-it-officially-starts-and-what-to-do-this-season-1.500724007",
-      "item_id": "c08008fa153d9d3310b9f7a98587f26852e12c6e"
-    },
-    "70ac0293c72cb5dbfa24a1bb089bb40425f8e81d": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "platinumlist_dubai_calendar",
-      "title_key": "спектакль балаганчик братьев гримм в дубае",
-      "url": "https://dubai.platinumlist.net/event-tickets/109309/balagancik-bratev-grimm",
-      "item_id": "d9c4c22349a36d6d5b8b2a12f8f48bf8fe50604e"
-    },
-    "0ba044a15f55ebd27c198fbb7adc3cf337e4a478": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "в районе business bay представили проект 60 этажного офисного небоскрёба berkeley tower",
-      "url": "https://t.me/dubaimap/14784",
-      "item_id": "9b1b7bfc58999e4c56fd6bff452095af95f66f99"
-    },
-    "e5106c9b156c84901c85c50e171478d8260bf191": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "tg_kstati_dubai",
-      "title_key": "в дубае автомобильный номер cc44 продали за 6 72 млн aed это 147 4 млн рублей",
-      "url": "https://t.me/kstati_dubai/2878",
-      "item_id": "897c7bc7e0dd83d95e3a3e8d1bb5612fed759fd8"
-    },
-    "cf6723396c69942cea54ebf980973bfb71880dfa": {
-      "first_seen_at": "2026-10-26T18:06:30.662990+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "в дубае появится золотая пешеходная дорожка",
-      "url": "https://t.me/dubaihighlights/6383",
-      "item_id": "0241883c16e1024be32f39b5e4d8cd94553985f9"
-    },
     "ef9cf527b69b8dcc764d3aaa458754c0721bd7e3": {
       "first_seen_at": "2026-10-27T08:40:05.762663+00:00",
       "source_id": "zawya_real_estate",
@@ -31465,6 +31325,167 @@
       "title_key": "одна из наших любимых локаций прошлой весны вернулась на новый сезон а теперь ещё и обзавелась постоянным адресом",
       "url": "https://t.me/dubai_pike/9715",
       "item_id": "4efa5ece8b97cfd2e2986003b8e0d6e3bb04da57"
+    },
+    "b94541f7e899fb3123dedbef230bb85b931c728d": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "uae construction faces cost pressures ahead of 2028 project peak jll",
+      "url": "https://www.zawya.com/en/projects/uae-construction-faces-cost-pressures-ahead-of-2028-project-peak-jll-2901029",
+      "item_id": "8c41880db074d20c27e957f308e9d3bb1180d355"
+    },
+    "19c69cbae88584da8ff3e326adc171e8910da1cf": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "saudi s bindawood acquires estonia dairy assets for 147mln",
+      "url": "https://www.zawya.com/en/capital-markets/saudis-bindawood-acquires-estonia-dairy-assets-for-147mln-2901059",
+      "item_id": "75d7d768c0b2cd455be680cd10f53bfa1b3f6ac2"
+    },
+    "38e126b9dc91dc7cad7cdf5f66b2495220ca3c22": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "uae market regulator rolls out new index tracking dubai abu dhabi stocks",
+      "url": "https://www.zawya.com/en/capital-markets/uae-market-regulator-rolls-out-new-index-tracking-dubai-abu-dhabi-stocks-2901056",
+      "item_id": "804419ccf425388825d87fb95dbd33604003effe"
+    },
+    "cb3abfe83aa91366a095294ba4fdd1613005725d": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "gcc lenders back funding for kuwait s largest water and power project",
+      "url": "https://www.zawya.com/en/capital-markets/gcc-lenders-back-funding-for-kuwaits-largest-water-and-power-project-2901138",
+      "item_id": "c56ab088ebc992a46ac61e18cdf25a2fa4436d67"
+    },
+    "c217b616465a9d43e37c29cf9c6e7955dcd4cb7f": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "marriott international and wheelbarrow limited sign agreement to bring the ritz carlton to nigeria",
+      "url": "https://www.zawya.com/en/press-release/companies-news/marriott-international-and-wheelbarrow-limited-sign-agreement-to-bring-the-ritz-carlton-to-nigeria-2889849",
+      "item_id": "e7a9759821cea3bfb6347d112918e1c160614e01"
+    },
+    "1cf4e20469dd5711c78ac6d530cbc419de58e5c1": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "help ag partners with ionq to advance quantum safe cybersecurity",
+      "url": "https://www.zawya.com/en/press-release/companies-news/help-ag-partners-with-ionq-to-advance-quantum-safe-cybersecurity-2906280",
+      "item_id": "aa14793374c6db8aa7a33788ef70da93692be313"
+    },
+    "d5759c7f3bbac18f9f5c0b1e4f7cee0a704f3306": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "qatar forecasts 5 4bln budget deficit for 2027",
+      "url": "https://www.zawya.com/en/economy/qatar-forecasts-5.4bln-budget-deficit-for-2027-2900779",
+      "item_id": "988affd9d0027f7edfbe98a167825aa607b22fe3"
+    },
+    "d182d07b528fc3753991a777f1015354bbe35996": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "oman mining venture targets copper gold",
+      "url": "https://www.zawya.com/en/business/mining/oman-mining-venture-targets-copper-gold-2884004",
+      "item_id": "2b0118c3925ba42c794ae96f970c13b893249e8d"
+    },
+    "c26db99bc14c09e65d905da2d42e8c2db4c218c3": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "watch emirati man spots 5 orcas off khor fakkan coast khalfan al naqbi 31 spotted the whales with friends during a morning fishing trip 1 m read",
+      "url": "https://gulfnews.com/uae/sharjah/watch-emirati-man-spots-five-killer-whales-off-khor-fakkan-coast-1.500779220",
+      "item_id": "9bffd9374bb1abf17b29cd9a3583c00e9c45f136"
+    },
+    "9d08c74aa1d35dd8dabfc45e4b2e9cc4f88c1c5f": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "pakistani artist makes mark at guggenheim abu dhabi 2 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/pakistani-artist-hamra-abbass-work-finds-permanent-home-at-guggenheim-abu-dhabi-1.500779250",
+      "item_id": "84467a6cabe83d55fc286263be354407d2aad31d"
+    },
+    "31a94d117cdd258bd256e98bb1aadf6b54599b9f": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae launches ai powered document attestation service 2 m read",
+      "url": "https://gulfnews.com/uae/government/uae-launches-ai-powered-document-attestation-service-1.500779200",
+      "item_id": "66b5b52a9f0625ab017292fbe82b6ba810a398c7"
+    },
+    "42f151605d355ffdaf577abeaf8191469cba0c0a": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai police hpe join forces on ai and security 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-police-hpe-join-forces-to-boost-ai-and-cybersecurity-1.500779157",
+      "item_id": "aaf73ded10b15e0fa53091f16171a920b1ca5d51"
+    },
+    "551024b656d9c719eafe2671adfaf5ef2665948e": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "sharjah explores ai and robotics at gitex 2026 2 m read",
+      "url": "https://gulfnews.com/uae/sharjah/sharjah-civil-defence-explores-ai-robotics-at-gitex-2026-1.500778951",
+      "item_id": "978ba14789aa7caae14706637a26e171dd874396"
+    },
+    "0f22c9a1a64eaffc4dcf573daead3d5adc7bb583": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "gdrfa dubai dell team up to advance ai and security 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/gdrfa-dubai-dell-join-forces-to-boost-ai-and-cybersecurity-1.500779104",
+      "item_id": "3331cc56213b81bac147381376ae492def9dc3aa"
+    },
+    "588d6cd94d9971cf91dc16b1b2265ba5ef8d47de": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae highlights water reuse at un water conference 2 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/water-is-a-national-priority-and-a-responsibility-towards-future-generations-uae-energy-and-infrastructure-undersecretary-1.500779158",
+      "item_id": "a8352d7f8419c6ed79027babed7cd81fd63d6db8"
+    },
+    "d5fce3b7d1eaa6b980c61f5a57f0bd4fe779279d": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "data is key to better water management terra expert 3 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/data-is-key-to-better-water-management-terra-expert-at-un-water-conference-in-abu-dhabi-1.500778968",
+      "item_id": "b1a5221e472967256a6fa86dfeaf2a7214a834ad"
+    },
+    "cf7f77cc412819130b9de981c5ced68bc4516fc9": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "inside abu dhabi s spectacular new guggenheim museum 2 m read",
+      "url": "https://gulfnews.com/entertainment/guggenheim-abu-dhabi-first-look-inside-the-new-art-landmark-1.500779050",
+      "item_id": "469330a31a8cdc189f66c0ed54ee276624bad3d6"
+    },
+    "394ccc6f61071b66415e7db077db92f190622f64": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "bollywood villains steal spotlight at guggenheim 3 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/bollywoods-iconic-villains-and-ramayana-steal-the-spotlight-at-guggenheim-abu-dhabi-1.500778561",
+      "item_id": "abdb7d7c580a70f1da14638fcb62389a4d123d7b"
+    },
+    "2b6ad217822a4cdd2a981fdc113a7f8d72ef5e64": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "inside guggenheim abu dhabi 20 years in the making 3 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/a-gift-from-the-uae-to-the-world-mohamed-khalifa-al-mubarak-on-abu-dhabis-cultural-vision-as-guggenheim-opens-1.500778475",
+      "item_id": "2cab5aca0a053525e623dcca197ce5b58a7e256a"
+    },
+    "6946e956d27233ce0adf30884142d6ef3c885b9d": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "guggenheim abu dhabi unveiled what we learned 3 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/guggenheim-abu-dhabi-what-mohamed-khalifa-al-mubarak-revealed-about-its-17-year-journey-1.500778525",
+      "item_id": "159fda3cf93c610e22a598b3b2c3fa2998dffc23"
+    },
+    "c814c433adc38eee058db932727938891e8367c3": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "how robotic technology is giving uae patients new hope 4 m read",
+      "url": "https://gulfnews.com/uae/health/a-look-inside-aster-walk-again-how-robotic-technology-is-giving-patients-new-hope-1.500779012",
+      "item_id": "6d4092d6431f1f7c3645ecb4e421bbf89d31c5ee"
+    },
+    "e2180d21dafab4f0ec9803f887d6c015a742f79e": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "platinumlist_arena_events",
+      "title_key": "dubai basketball vs besiktas istanbul in dubai",
+      "url": "https://dubai.platinumlist.net/event-tickets/110053/dubai-basketball-vs-besiktas-istanbul",
+      "item_id": "a9ae74132fe4343730860afd60fb483666d2e7a0"
+    },
+    "951008a6c1b6044b5b3c1eb384334766a4279b09": {
+      "first_seen_at": "2026-12-11T01:18:56.085028+00:00",
+      "source_id": "tg_dubai_zdorovo",
+      "title_key": "днём в дубае появляется почти на 1 6 млн человек больше чем постоянное население эмирата это те кто приезжает сюда",
+      "url": "https://t.me/dubai_zdorovo/7181",
+      "item_id": "9d7600c942e50ceeff2efe16706afe50000b0576"
     }
   }
 }

@@ -30912,6 +30912,41 @@
       "title_key": "в оаэ готовятся к запуску летающих такси",
       "url": "https://t.me/dubai_media/6153",
       "item_id": "a86c35728596bba9718edba0b16dbfaa130612e1"
+    },
+    "82ca125cc5633425b6c5adee3ee28db2330c7f40": {
+      "first_seen_at": "2026-12-13T03:45:29.443440+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "middle east war 5 things uae residents need to know houthis claim attacks on jeddah port and saudi oil pipeline yemen prison death toll rises just now 3 m read",
+      "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-2-1.500781848",
+      "item_id": "85ab0228954b8041dbf2c2eba3cc6ffddde1106e"
+    },
+    "a08cc38644bf9f291c61b64070da3424d2cbda89": {
+      "first_seen_at": "2026-12-13T03:45:29.443440+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae weather fog expected temperatures to rise further 34m ago 2 m read",
+      "url": "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-7c-fog-expected-over-the-coming-days-1.500781831",
+      "item_id": "11a63eea69bcc5772a5fe6d7f0471eed340c5fe0"
+    },
+    "d73c0c6943d16aad51e245458e935a1fd370a5f6": {
+      "first_seen_at": "2026-12-13T03:45:29.443440+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "who monitors dubai s self driving taxis on the road 1h ago 2 m read",
+      "url": "https://gulfnews.com/living-in-uae/transport/dubais-self-driving-taxis-who-comes-to-your-aid-if-a-technical-problem-occurs-mid-journey-1.500781776",
+      "item_id": "02338674d052d09cbae0e74e23ed4045069c9396"
+    },
+    "bdf1835a4555253be62cba367a8aa2bb06e17117": {
+      "first_seen_at": "2026-12-13T03:45:29.443440+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dh30m uae lottery one winner takes home dh100 000 1 m read",
+      "url": "https://gulfnews.com/uae/dh30m-uae-lottery-one-winner-takes-home-dh100000-are-you-holding-a-winning-ticket-1.500781450",
+      "item_id": "b24858f5227b6eb0587d8fa84299ae87563230fc"
+    },
+    "92009f4e0fa80989fac87136a0bbafb8bc98b0e0": {
+      "first_seen_at": "2026-12-13T03:45:29.443440+00:00",
+      "source_id": "platinumlist_dubai_calendar",
+      "title_key": "urbn presents jason derulo at be beach dubai",
+      "url": "https://dubai.platinumlist.net/event-tickets/110630/urbn-presents-jason-derulo-at-be-beach-dubai",
+      "item_id": "40ab624bbecf39152c356f26f44b6ea7d449fb97"
     }
   }
 }

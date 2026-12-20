@@ -1,286 +1,6 @@
 {
   "version": 1,
   "items": {
-    "a0ebef6c414faa8516c7a6dc54fae53c0e6f88cf": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "saudi aljazira bank plans t2 capital sukuk via private placement",
-      "url": "https://www.zawya.com/en/economy/saudi-aljazira-bank-plans-t2-capital-sukuk-via-private-placement-1993102",
-      "item_id": "406b45fc51a81ada9e34307958501f0ed0ec05a9"
-    },
-    "ed6e962df66c4da2fe709da93375a35005c8f8ad": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "edge entities collaborate as cmd and sdf portfolio company dronamics sign mou on next generation propulsion systems",
-      "url": "https://www.zawya.com/en/press-release/companies-news/edge-entities-collaborate-as-cmd-and-sdf-portfolio-company-dronamics-sign-mou-on-next-generation-propulsion-systems-1961676",
-      "item_id": "0d6d7a55ecbdf466ad431088858bb1ac8e3af2ea"
-    },
-    "dcb399bfa3457c0296b1de2618e7f5de84a5dbfe": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "property_finder_blog",
-      "title_key": "best place to live between dubai and abu dhabi",
-      "url": "https://www.propertyfinder.ae/blog/best-place-to-live-between-dubai-and-abu-dhabi",
-      "item_id": "4e3c45d305e0939c5fe755e2f0d850f487146bfb"
-    },
-    "75231b2cafac149ab949fd801851524fb52f3324": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "emaar_press_releases",
-      "title_key": "greencrest at dubai hills estate 26 units",
-      "url": "https://www.emaar.com/en/properties/greencrest-at-dubai-hills-estate",
-      "item_id": "5990f715f73c441a5845dee3c565bb05b46712dd"
-    },
-    "b9b62f254d27a183f99c2545d09b1f8b0f6fd744": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "emaar_press_releases",
-      "title_key": "terra woods at expo living by emaar 25 units",
-      "url": "https://www.emaar.com/en/properties/terra-woods-at-expo-living",
-      "item_id": "3f0c5696c979a5c3c40eaf8c7e63f4112d5799e0"
-    },
-    "206213909249ea3b80546551928ccd792e22adfb": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "emirati artists reimagine childhood through art exploring childhood memories through art and playful creativity 1h ago 6 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/what-we-left-in-the-sandbox-two-emirati-women-reimagine-childhood-through-art-in-abu-dhabi-1.500737063",
-      "item_id": "1fb4610ef5f49be3edcd3ad30f46e4d6b80d4629"
-    },
-    "660d5d9f8fa512d9e293996c5c654a520be094ac": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "mohammed bin rashid honours excellence award winners 1h ago 3 m read",
-      "url": "https://gulfnews.com/uae/government/mohammed-bin-rashid-honours-uae-government-excellence-award-winners-1.500737371",
-      "item_id": "f10d1b511de15b6b3a355bf28922b2ce6204a8f7"
-    },
-    "dc85292e16858573c712a72baf3da1ff2447bb41": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "how dubai police cracked two staged murders 2h ago 5 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubai-police-reveal-how-tiny-clues-exposed-murders-disguised-as-suicide-and-accident-1.500737247",
-      "item_id": "087fdb9ec44fbb62fd51c89e7930d5a3dec60016"
-    },
-    "bf4870433a7ec1094edb222ae1b5f802dcc594e5": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae off roading pioneer dies in dubai aged 59 2h ago 3 m read",
-      "url": "https://gulfnews.com/uae/uae-off-roading-pioneer-and-gulf-news-fun-drive-hero-dies-in-dubai-aged-59-1.500737279",
-      "item_id": "1cb7454f0e34be608fc77ac60091881f3d03521f"
-    },
-    "a76fe2e01dd5d2b9d4bfcabc1b53f2a882f42d90": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "24 year old emirati wants to put uae on horology map 2h ago 5 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/nothing-is-cooler-than-a-simple-watch-says-abu-dhabis-young-watchmaker-1.500737250",
-      "item_id": "3afedb3ff08d48945062ecf270a29de226f4c9c2"
-    },
-    "25da5f2f92efdb5b4be1115e133a86bdc35585a6": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "flying from uae today flight updates you should know 8 m read",
-      "url": "https://gulfnews.com/world/mena/uae-flights-status-today-emirates-etihad-flydubai-air-arabia-cancellations-delays-as-saudi-routes-remain-disrupted-1.500737076",
-      "item_id": "4c4c4cbcf16b56eb14d828e03e5a328def1f1c0a"
-    },
-    "298a7f6621b199bcd866b4cd8bbbc4749d47786e": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "sheikha bodour honours winners of sibf 2026 awards 3 m read",
-      "url": "https://gulfnews.com/uae/people/sheikha-bodour-honours-winners-of-sharjah-book-fair-2026-awards-1.500737149",
-      "item_id": "d017104fab15f61d7465499572172a1872dadd00"
-    },
-    "6bc045539d5e84f47b3a7da2f05a5be616ded3d3": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai s new tourism club offers five year visas 5 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubais-new-tourism-club-offers-five-year-visas-hotel-upgrades-and-exclusive-perks-1.500737125",
-      "item_id": "f4f20574850f759a0a57bfdfcecb7c8fd786990d"
-    },
-    "b1c08f1ce52f85fd63b76ee4037b7f3e44a36700": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae invests 3m for new rain enhancement research 2 m read",
-      "url": "https://gulfnews.com/uae/uae-announces-3-million-funding-for-new-rain-enhancement-research-projects-1.500737047",
-      "item_id": "52412a55da27549211b28a6a8a06c547d63cd863"
-    },
-    "18e06d583f22d932122f047b4012d928c669487d": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "sharjah automates fire damage certificates 2 m read",
-      "url": "https://gulfnews.com/uae/emergencies/sharjah-fire-victims-to-get-free-damage-certificates-without-applying-1.500737049",
-      "item_id": "44b1cd1274f39ebddb79c3172f6619388b187894"
-    },
-    "a5e78de38e25cd05468a473d279a195ca212f5bf": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae students win silver at robotics olympics in korea 2 m read",
-      "url": "https://gulfnews.com/uae/uae-students-win-silver-at-robotics-olympics-in-south-korea-1.500737035",
-      "item_id": "8630f19b86858f596ec1849afe261b19e13b4716"
-    },
-    "ac35eea0930f81cf88ab8b9b5b73936e9f323b8a": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai sets sights on becoming healthy ageing hub 4 m read",
-      "url": "https://gulfnews.com/uae/health/dubai-aims-to-become-global-hub-for-healthy-ageing-1.500737013",
-      "item_id": "86860cad4ae28aa2cc3dbf0afa1f0b8ced4d09c8"
-    },
-    "63406fbc70a6b553e5e2b88bdb2aa112966b9a66": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "how uae workers can stay ahead as ai reshapes jobs 6 m read",
-      "url": "https://gulfnews.com/living-in-uae/ask-us/uae-jobs-at-risk-from-ai-which-roles-are-most-vulnerable-and-how-to-protect-your-career-1.500736972",
-      "item_id": "7edd80af0d93ec760859c92482dc1ee2cc1f1478"
-    },
-    "b8563eb704620a4781df50519e4b44b8ea50f7f4": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "platinumlist_dubai_calendar",
-      "title_key": "cirque de cuisine night brunch at atlantis the palm",
-      "url": "https://dubai.platinumlist.net/event-tickets/109680/cirque-de-cuisine-night-brunch-at-atlantis-the-palm",
-      "item_id": "faa480fa864a94c0b941b258c43c5e11a17bce8d"
-    },
-    "52a7378c40de5a8e93f828529e54a77adce16f23": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "platinumlist_dubai_calendar",
-      "title_key": "dubai garden glow dinosaur park fantasy park",
-      "url": "https://dubai.platinumlist.net/event-tickets/dubai-garden-glow",
-      "item_id": "02d0f768fe989892b45b77e5a8815312dcd294d0"
-    },
-    "96b01f168bb5be933b5ced893e3ff5f3d9ec438f": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "whatson_ae_feed",
-      "title_key": "ras al khaimah is getting a 38 hour techno music festival",
-      "url": "https://whatson.ae/2026/11/ras-al-khaimah-is-getting-a-38-hour-techno-music-festival",
-      "item_id": "c0db51919bec02ef9a782a3a6254126c7950f966"
-    },
-    "4942da1980d659f789a65daff7819e60403d7bab": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "whatson_ae_feed",
-      "title_key": "33 of the biggest concerts and live shows coming to dubai",
-      "url": "https://whatson.ae/2026/11/the-biggest-concerts-and-live-shows-coming-to-dubai",
-      "item_id": "12300c1cf1f43327203479a78a839206f64ae574"
-    },
-    "6dfa92e3831376658b81f52e1943fda9259f9dba": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "casa mia at le méridien dubai serves a black truffle menu until 30 november",
-      "url": "https://dubaiedited.ae/casa-mia-at-le-meridien-dubai-serves-a-black-truffle-menu-until-30-november",
-      "item_id": "a2e309fbb6b7e5645ca52147497a2fe4d172241a"
-    },
-    "7f7cb2e12e5e48e0725a821bac0328a7b633d346": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "life of paaji comedian jaspreet singh brings straight up to emirates international theatre on 28 november",
-      "url": "https://dubaiedited.ae/life-of-paaji-comedian-jaspreet-singh-brings-straight-up-to-emirates-international-theatre-on-28-november",
-      "item_id": "804bd62b1e9334e3703064112fdc30cb637a0323"
-    },
-    "0cef37888b8184209da7578c35ffd471867e3663": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "оаэ выдали индии подозреваемого в изнасиловании",
-      "url": "https://t.me/uaegeneralnews/18115",
-      "item_id": "e88850287d74446aedea3f13bae5e43e63b69532"
-    },
-    "f10f22afbbaec807006957d594493b2c2ac398e7": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "на востоке оаэ произошло землетрясение",
-      "url": "https://t.me/uaegeneralnews/18114",
-      "item_id": "a78fbcc5634ce561bcc826b8b9538f8dd12d37b1"
-    },
-    "494d7ef8f46b63e504977fd42801d88996754fe0": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "в dubai safari park ушла из жизни жираф далия",
-      "url": "https://t.me/dubaimap/14895",
-      "item_id": "2c46cdbe7cba4fe0d62ec788f9ede16004ba56c8"
-    },
-    "13a449d45b6356a802d353fcc1500ffc42836055": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "заверять больничный самому больше не нужно заявку подаст клиника",
-      "url": "https://t.me/dubaimap/14894",
-      "item_id": "1861015bb966801acf5fb5717beaaa85bb793963"
-    },
-    "d64ace10864e3346de203bcbad8dd1dfca2064cd": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "в шардже открылась книжная ярмарка",
-      "url": "https://t.me/dubaimap/14893",
-      "item_id": "d638edcaf4848d7c72386d94bba56b4bd3274b42"
-    },
-    "fcaecae146f5d315ffacc8e59d76095a4a178d7f": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_kstati_dubai",
-      "title_key": "жители оаэ скоро смогут купить летающие автомобили для личного пользования",
-      "url": "https://t.me/kstati_dubai/2920",
-      "item_id": "d142935c24968df0698688f3534269c6bdc238e9"
-    },
-    "cd8a93d68dac418db169dd13fe4e33f15d51e628": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_zdorovo",
-      "title_key": "dubai design week что успеть посмотреть до воскресенья",
-      "url": "https://t.me/dubai_zdorovo/7011",
-      "item_id": "98a05a36bd66654dbf4949dac0374e5ce1e1d611"
-    },
-    "0dd59e425706e19467fd3e4337712205ef3cd027": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в дубае открыли регистрацию на первый в мире международный чемпионат по киберспорту среди школьников",
-      "url": "https://t.me/dubai_media/5838",
-      "item_id": "4a3402a76e6d29d2a6f8d14c55ad878916b3449f"
-    },
-    "2803b6d20bf18dc1587a089b45878cf5988620f1": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в оаэ стартовала распродажа 11 11 скидки до 90 и товары от 1 aed",
-      "url": "https://t.me/dubai_media/5837",
-      "item_id": "95f251e1ef97e96c3bed09fde4dd7eab9c008afe"
-    },
-    "8413507af2450bdf5cb95dac956d0f1c07c2f129": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "выпускники мгу могут претендовать на золотую визу оаэ на 10 лет",
-      "url": "https://t.me/dubai_media/5836",
-      "item_id": "2c44c5fd3673f544a165b78447d68bdfa2692089"
-    },
-    "263103bbecd4bc684e94c6a2a2bc049717c399e1": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в дубае проходит design week фестиваль дизайна с бесплатным входом",
-      "url": "https://t.me/dubai_media/5835",
-      "item_id": "c23d3b6f5486e6da848ede4c7bf62a2915377928"
-    },
-    "f4ef892cc8d1ed37a7739afaf80afbbb7f3eaef9": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в оаэ упростили оформление больничных",
-      "url": "https://t.me/dubai_media/5834",
-      "item_id": "de29428ea340f032445a29de77a11d25d12e56da"
-    },
-    "ac89fca7df49907b0a9ccdbd95744563d155fc94": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "в оаэ появятся летающие автомобили",
-      "url": "https://t.me/dubaihighlights/6433",
-      "item_id": "7c50edb4f450c9a43f0c418318ceaa27e9d08eb7"
-    },
-    "ab2a4f2cb5987b4860501845050b50d530bfe7d0": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "в оаэ врачам разрешили превышать скорость на 40 км ч",
-      "url": "https://t.me/dubaihighlights/6432",
-      "item_id": "90749dfab2c8f0a37b592215140e13aa727d5946"
-    },
-    "2e93b9b2ca9420f8b5ead416f7b6571b421495a7": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_pike",
-      "title_key": "и да до 8 ноября в d3 проходит dubai design week с выставками инсталляциями лекциями и мастер классами вход",
-      "url": "https://t.me/dubai_pike/9353",
-      "item_id": "42a58878f1a728cdf1209df7aeb137c8f5562727"
-    },
-    "e1f365899e214dcae6bd2b1c917e4e5b8d324667": {
-      "first_seen_at": "2026-11-05T16:19:32.476502+00:00",
-      "source_id": "tg_dubai_pike",
-      "title_key": "вау какой фэнси спорт инвентарь итальянского бренда giobagnara был замечен на dubai design week",
-      "url": "https://t.me/dubai_pike/9351",
-      "item_id": "e30f79296a17ea19079645688a2df4ee921a85ae"
-    },
     "7dda4b8d1d918d2cdebd3486719af3357e0455cd": {
       "first_seen_at": "2026-11-05T19:22:48.083073+00:00",
       "source_id": "zawya_real_estate",
@@ -30695,6 +30415,97 @@
       "title_key": "формула 1 в абу даби остаётся до 2040 года",
       "url": "https://t.me/whitewilldubai/9581",
       "item_id": "1cc1e07e3a7c4e6bc7505bb0f985fe8d117f7087"
+    },
+    "d9c1100ff8086e24867aab3f836389f64abb8910": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae swat challenge sets guinness records in dubai twice five events test elite teams competing for the uae swat trophy and 260 000 22m ago 4 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubais-swat-challenge-draws-record-109-teams-from-48-countries-1.500790605",
+      "item_id": "729a887681d193ea37a5dadd6bd261dc49279ffc"
+    },
+    "8469b065fd68df6583cb68d8ac835a02a8e4d021": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai s global village announces drone show update 32m ago 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubais-global-village-suspends-drone-show-scheduled-for-december-20-1.500790672",
+      "item_id": "9f4035c3b395517fd7d03bc0cda5fa834ac19f26"
+    },
+    "7f802d0ae6025d450242bf946a6135246b746502": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "middle east conflicts what uae residents need to know 1h ago 3 m read",
+      "url": "https://gulfnews.com/uae/uae-residents-update-regional-tensions-hormuz-shipping-and-flight-updates-1.500790636",
+      "item_id": "355968b614f6983cc830689e95e830fa8bbb505e"
+    },
+    "397798be0934cd8ee07e7d9f93d15f98682a3369": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai nye best spots to watch burj khalifa fireworks 2h ago 6 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-new-years-eve-2027-free-burj-khalifa-fireworks-viewing-spots-1.500790567",
+      "item_id": "e9118d0c721b6c240e42228d0fcd222b469fe0c7"
+    },
+    "7fae14021984337345fe4ce1322579e6ea57073b": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai police takes road safety lessons to kindergarten 3 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-police-plans-uae-wide-expansion-of-childrens-traffic-village-1.500790548",
+      "item_id": "53d7073c3b902105cf7d8d2b278505954f05cf49"
+    },
+    "984829d34940f11b8dfd0c7bb54af52786845745": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "sharjah police announce new year 2027 traffic plan 2 m read",
+      "url": "https://gulfnews.com/uae/sharjah/sharjah-police-step-up-security-for-new-year-2027-celebrations-1.500790507",
+      "item_id": "51b35903f04b05a406d099d0a110a9f095c11728"
+    },
+    "4161a8c02c8180d354d413766c5464909ce36495": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai achieves clean energy target four years early 2 m read",
+      "url": "https://gulfnews.com/business/energy/dubai-clean-energy-share-hits-258-beats-2030-target-1.500790253",
+      "item_id": "b5a49a2ebb494d8f0f62add7253e7fa9c6ce9876"
+    },
+    "99e2bb879156f163bf81a5b24449f7b41b4a01cf": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai sets new rules for wedding event photographers 2 m read",
+      "url": "https://gulfnews.com/uae/government/dubai-introduces-dh500-wedding-photography-permit-fines-of-up-to-dh40000-1.500790503",
+      "item_id": "1500d5ea6253a795141053340c584b43770c4cc5"
+    },
+    "f4b9f934489334c95fd5516af2db3efb85d505a4": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "emirati women drive change across key sectors in 2026 4 m read",
+      "url": "https://gulfnews.com/uae/people/c3ui52a-uae-2026-review-emirati-women-move-from-1.500790394",
+      "item_id": "a137dcf7de3d1e006b5d6f20975811bc168f0737"
+    },
+    "74510e343c758a456b5b7ec6a35d2f13c587f289": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "digital health twins a new way to track your body 3 m read",
+      "url": "https://gulfnews.com/uae/health/dubais-digital-health-twin-offers-a-glimpse-into-the-future-of-healthcare-1.500790498",
+      "item_id": "9c6145d3ac0c4171a0674c9897b53dcb40056b28"
+    },
+    "246dd9fc0d54d530b5018bf33d66c070b49c9127": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "what hackers can do with a single copy of your passport 7 m read",
+      "url": "https://gulfnews.com/living-in-uae/ask-us/how-much-damage-can-hackers-do-with-your-passport-uae-experts-explain-the-risks-1.500790483",
+      "item_id": "9fd5aa99412a13f3286b1a6a4a628b71d560d6ae"
+    },
+    "c8340018ccbdcc3951e25f7e9c2798d2f3e74c40": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai opens seven new community parks in al khawaneej 3 m read",
+      "url": "https://gulfnews.com/uae/environment/dubai-adds-seven-new-parks-to-al-khawaneej-neighbourhoods-1.500790481",
+      "item_id": "fceb5dd72340e153247d6db359bcdb838d2a0cd2"
+    },
+    "8b2ecefa81b19b3b00aef0eeff2a94a156773ff6": {
+      "first_seen_at": "2026-12-20T16:41:29.374877+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в дубае фотографам придется платить aed 500 за съёмку каждой свадьбы и мероприятия",
+      "url": "https://t.me/dubai_media/6207",
+      "item_id": "6b7e106864cd10b5c8ef91f7078ceec2e4be0f82"
     }
   }
 }

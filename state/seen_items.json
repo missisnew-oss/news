@@ -1,384 +1,6 @@
 {
   "version": 1,
   "items": {
-    "c2280579ac4c7a52b6629950b96bff42c3522a00": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "bahrain airport company renews partnership with uk group analogic",
-      "url": "https://www.zawya.com/en/business/bahrain-airport-company-renews-partnership-with-uk-group-analogic-1882566",
-      "item_id": "ed1e3eb3e6ec7cfbc82cc1049f99340122cd6623"
-    },
-    "ce43af6b6af9f7022d3d471c10b5dd873921ae7b": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "etisalat money and ogold join forces to bring buying and selling gold and silver into everyday digital finance",
-      "url": "https://www.zawya.com/en/press-release/companies-news/etisalat-money-and-ogold-join-forces-to-bring-buying-and-selling-gold-and-silver-into-everyday-digital-finance-2139006",
-      "item_id": "97b4b022f68814a6f0f8a540738358eac3d17311"
-    },
-    "1ed2afc6573532c8cc0a973923c151aea192a320": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "property_finder_blog",
-      "title_key": "how to get a building permit in dubai",
-      "url": "https://www.propertyfinder.ae/blog/how-to-get-a-building-permit-dubai",
-      "item_id": "dfa4cb618e209081a3f5683ebd0ea9c09cfed31e"
-    },
-    "70be085cc548872d57329641ca56bfe730762161": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "sharjah approves housing aid for 1 100 families the council reviewed housing support government finances and digital development projects just now 3 m read",
-      "url": "https://gulfnews.com/uae/sharjah/sharjah-executive-council-approves-housing-support-for-1100-families-1.500742365",
-      "item_id": "3249fc70b2d85b3b56d98123ee083fde522fb694"
-    },
-    "926e35c581fd92f6865a45188886cbd38901d5ff": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "abdullah attends us russia ukraine talks in abu dhabi 6m ago 2 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/abdullah-bin-zayed-attends-us-russia-ukraine-trilateral-talks-in-abu-dhabi-1.500742343",
-      "item_id": "20e57b2c69f4c2e1909d818f7407df1e95509d89"
-    },
-    "d217f28f89d18a1267e277b4f2a9eef04654d39c": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "mcilroy looks confident at the dp world tour finale 13m ago 2 m read",
-      "url": "https://gulfnews.com/sport/rory-mcilroy-looks-confident-as-he-gets-closer-to-joining-colin-montgomeries-dp-world-tour-club-1.500742322",
-      "item_id": "d72e2c4690dd3cc71c085efc1e7b65b82fa6f9fd"
-    },
-    "68baf2f2b2a088846f5d521a5806b138835cf82c": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "flydubai brings back three european routes in december 36m ago 3 m read",
-      "url": "https://gulfnews.com/business/aviation/flydubai-announces-december-launch-dates-for-flights-to-3-european-destinations-1.500742341",
-      "item_id": "521b98dd20e1fdcd6fbea13f20a873b573bbd2c1"
-    },
-    "02dd171914b44825bba5c8a2374386e736beec88": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "how can parents spot early signs of child abuse 48m ago 3 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-launches-campaign-to-detect-child-abuse-and-neglect-early-1.500742230",
-      "item_id": "824a9515e461558a8f898830e51f84065f09e81c"
-    },
-    "e514ab980057007bf9da107af749b876f71a0dca": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "stakes are high ahead of the dubai sail grand prix 52m ago 2 m read",
-      "url": "https://gulfnews.com/sport/stakes-are-high-ahead-of-the-emirates-dubai-sail-grand-prix-1.500742329",
-      "item_id": "08de706f1ea6d1ee0708c99522372a3668c2ced2"
-    },
-    "b56f8241ff54297bfe11187fd32c80bcb91d1e75": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "update dubai metro to reach al maktoum airport city by 2031 1h ago 1 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubai-metro-to-extend-to-al-maktoum-airport-city-by-2031-1.500742291",
-      "item_id": "f642437ccca3483b377fa25bf0c597cd50981334"
-    },
-    "c5e8a7f5d094b1baf27bf5075f32c3eef5d294b6": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "electric car safety what drivers often overlook 1h ago 4 m read",
-      "url": "https://gulfnews.com/living-in-uae/transport/uae-ev-drivers-why-accidents-and-breakdowns-need-different-safety-precautions-1.500742226",
-      "item_id": "1c1cfdf9d3a2708a213aeb0dda5c7adf61c6eeb6"
-    },
-    "652ce47b399f575fedf92d8f33127e8620ee2cff": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "emirates boosts winter flights from dubai 1h ago 3 m read",
-      "url": "https://gulfnews.com/business/aviation/emirates-adds-more-premium-economy-seats-and-winter-flights-from-dubai-1.500742245",
-      "item_id": "9c5a848926f1a32787e90688d42dc43cc4028060"
-    },
-    "af848224756fa3ef3eddd58a42ff7a1bd1b63ca4": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae leaders attend we will emerge stronger session 1h ago 2 m read",
-      "url": "https://gulfnews.com/uae/government/uae-president-vice-president-attend-we-will-emerge-stronger-session-at-government-annual-meetings-1.500742224",
-      "item_id": "4beadeddbad5eb17b7327114407afe0d2a35ac45"
-    },
-    "27a3b7871d66a2c018d2bb5ca66206a868f900f9": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae flights what routes are still disrupted this week 1h ago 8 m read",
-      "url": "https://gulfnews.com/business/aviation/uae-flights-status-update-emirates-etihad-flydubai-air-arabia-cancellations-and-delays-for-november-10-1.500742182",
-      "item_id": "fd20f70ce3fba89a2d908c675b8eebe5d5518f59"
-    },
-    "44d9989a86f2f9cd026b6b2a3aca6fce3fa939d9": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "abu dhabi hosts military medicine congress first views 2h ago 4 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-hosts-46th-world-congress-of-military-medicine-as-visitors-react-to-new-technology-on-opening-day-1.500742164",
-      "item_id": "71bc5d88cfc4317b00167961b05d71c97dadae50"
-    },
-    "d38c950c5a7b85c3c22be81e0a1bcd6291dbff26": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae s nextgen joins openai as select partner 2 m read",
-      "url": "https://gulfnews.com/uae/uaes-nextgen-joins-openai-select-partner-to-drive-ai-integration-across-key-sectors-1.500742148",
-      "item_id": "7ab0b5af2163fc0fb1d13d0355c79031fbffd863"
-    },
-    "94db290e9419cfb55d4f7ea21ae8688e0593057a": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "platinumlist_dubai_calendar",
-      "title_key": "anotr live in dubai pacha icons at playa pacha five luxe jbr",
-      "url": "https://dubai.platinumlist.net/event-tickets/104365/anotr-live-in-dubai-pacha-icons-at-playa-pacha-five-luxe-jbr",
-      "item_id": "310da966c87ee5629ac04f7a708f1652b1bd34c7"
-    },
-    "884035e0693f82f3cfdc1aa74e87329237aa3be8": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "whatson_ae_feed",
-      "title_key": "ras al khaimah is ringing the 2027 new year with an 11 hour celebration",
-      "url": "https://whatson.ae/2026/11/ras-al-khaimah-is-ringing-the-2027-new-year-with-an-11-hour-celebration",
-      "item_id": "8143780b6e9ba5e19cd08a50313934f1f2b4d6eb"
-    },
-    "63a250fac685b5e7e75b2cec84464749cc36f87a": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "whatson_ae_feed",
-      "title_key": "8 amazing new restaurants to try in abu dhabi",
-      "url": "https://whatson.ae/2026/11/8-amazing-new-restaurants-to-try-in-abu-dhabi",
-      "item_id": "838d8b0a868b65197cfed809fc3d1c1a93ad06b2"
-    },
-    "04471c2b4c3a5a204e1ccc530dc194085588ca78": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "whatson_ae_feed",
-      "title_key": "this new pedestrian bridge connects coca cola arena to the dubai metro",
-      "url": "https://whatson.ae/2026/11/this-new-pedestrian-bridge-connects-coca-cola-arena-to-the-dubai-metro",
-      "item_id": "fcd0c11e277f52e8fb083bf3e78a379b69452ee7"
-    },
-    "b5f6072d1cb406ebb3f756067bf4a41df7b99853": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "whatson_ae_feed",
-      "title_key": "akon to headline the emirates dubai 7s 2026",
-      "url": "https://whatson.ae/2026/11/akon-to-headline-the-emirates-dubai-7s-2026",
-      "item_id": "e74a1492671bec76e0fd9f988c88a2aab605731c"
-    },
-    "04283dd3d1179c178a9c2d84e17674176a4dcc91": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "pay with your steps at salata on alserkal avenue this november",
-      "url": "https://dubaiedited.ae/pay-with-your-steps-at-salata-on-alserkal-avenue-this-november",
-      "item_id": "c0329b3dad89a65aad91d4e73ad29b2eed1ab6a3"
-    },
-    "fdca3effffaf105eb44ba53d4a1c412fee1c374e": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "bar du port a postcard from the harbour",
-      "url": "https://dubaiedited.ae/bar-du-port-review-a-postcard-from-the-harbour",
-      "item_id": "95f9e1674acf82ef3bad8b3701e2595a563fcc82"
-    },
-    "5f29f88cdc966ab07a74840b8d1b00136344d348": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "в столице оаэ стартовали переговоры россии сша и украины",
-      "url": "https://t.me/uaegeneralnews/18152",
-      "item_id": "20aacd7c977dcf495af67b04c6808b72a4c5b733"
-    },
-    "a2d7a35bb91f36f219cbcd68603dd16220d731fb": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "в абу даби появятся новые платные парковки",
-      "url": "https://t.me/uaegeneralnews/18151",
-      "item_id": "3a04292af213bd094e09bdf4875b9c04a88c7384"
-    },
-    "c6cb723acc0c90ff887bb7b16f1e1b6fe1573913": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "в автопарк полиции абу даби вернулся легендарный porsche 924",
-      "url": "https://t.me/uaegeneralnews/18150",
-      "item_id": "a8fb1bb09541e232c5f6918bca13ccc20d39994b"
-    },
-    "7f12eae7c3c66e7dc52a1dc8a09fb05fc2de26f3": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "снимки из космоса показывают как изменился дубай за 22 года",
-      "url": "https://t.me/uaegeneralnews/18149",
-      "item_id": "e4fc7f997227a1f1e416a32913201d786d2c5359"
-    },
-    "bdc7caee8a668be0de930452e96da6e63685bcdb": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "в оаэ провели презентацию туристических маршрутов россии",
-      "url": "https://t.me/uaegeneralnews/18148",
-      "item_id": "51ba85040a973aa9de53575fdaf5196ad22780d7"
-    },
-    "aeb2a53fab1d02022f8524cf75113707a587366a": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "жителей оаэ призвали не смешивать химикаты",
-      "url": "https://t.me/uaegeneralnews/18147",
-      "item_id": "1b0828cc798a8eccc4eca1fcbeab9f868ea00ee0"
-    },
-    "e2d7afe121ec868404049330d2bc6d810a5cbf22": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "в дубае открыли мозаичный тоннель",
-      "url": "https://t.me/uaegeneralnews/18146",
-      "item_id": "ba19cab52228eb6730c4d47f0910de3997cea620"
-    },
-    "2458bf548e74db7bf90b55876f3e85047356577f": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "для жителей оаэ упростили въезд в европу",
-      "url": "https://t.me/uaegeneralnews/18145",
-      "item_id": "b86ac4c98e47521a5c9c1537106df756d946d214"
-    },
-    "807b2b3d51f46ad9984eb250f6c89839cfaabf16": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_russianemiratesnews",
-      "title_key": "в оаэ призвали не пропускать школьные занятия",
-      "url": "https://t.me/russianemiratesnews/28722",
-      "item_id": "e4ed378bd96688403b777b771aea786c542ba3b7"
-    },
-    "2528390650040e6bc6d9c80e5607a127c53b66a1": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_russianemiratesnews",
-      "title_key": "на рынке труда оаэ лидирует женский персонал",
-      "url": "https://t.me/russianemiratesnews/28721",
-      "item_id": "51aefff9a8b4e89ea984224657524dcea298b3ed"
-    },
-    "f6341cc62ab32dcc6d03d478d610e7b757f375c5": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_russianemiratesnews",
-      "title_key": "женщину депортируют из оаэ за публикацию видео с ребенком",
-      "url": "https://t.me/russianemiratesnews/28719",
-      "item_id": "4e02ac5554efcbd1b9810986d82186bbd2cf3f5a"
-    },
-    "8ed1c39ee271d99348c74eeec7f0bbf84bd16306": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_russianemiratesnews",
-      "title_key": "в оаэ выпустили разъяснения по возврату ндс",
-      "url": "https://t.me/russianemiratesnews/28718",
-      "item_id": "92faa8f2ee702f4ed74f325bc6c84c24d3b4224f"
-    },
-    "5c02baa0a75f0e1361f9b31ba825c7ae71817a4f": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_russianemiratesnews",
-      "title_key": "в дубае расширили возможности обучения гостиничному делу",
-      "url": "https://t.me/russianemiratesnews/28716",
-      "item_id": "5f7fdd5f015cb8ecbeaaf405fd3f72d225950b0c"
-    },
-    "6fb12b57993a65a60855af20a5e2478653012820": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_russianemiratesnews",
-      "title_key": "города оаэ отличились в семейном туристическом рейтинге",
-      "url": "https://t.me/russianemiratesnews/28711",
-      "item_id": "a8db76a28e35adc709faee4da42d07f2cf0e2106"
-    },
-    "27f3a50ca5e302d7c536f28fc88e409bb01316b7": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "оаэ первыми за пределами европы начали внедрять цифровую систему eata carnet которая заменит бумажные таможенные",
-      "url": "https://t.me/dubaimap/14919",
-      "item_id": "9e606da656081d6d204d75f8b9a0dd25cb740465"
-    },
-    "8b61601950ca0f463acaaf1c146841a2ad056b9d": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "дубай стал вторым городом мира для отдыха с детьми",
-      "url": "https://t.me/dubaimap/14918",
-      "item_id": "e43fa943e807b4ff16c3bf4fbbb3a7fc706e8a4d"
-    },
-    "47956ba9ab677320eb0ec09ee57910abe9e04fab": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "maserati построят собственный жилой остров на искусственном архипелаге the world islands первые объекты планируют",
-      "url": "https://t.me/dubaimap/14917",
-      "item_id": "5c575e00e1bcd39e37b02ce771104aac43c46f20"
-    },
-    "939d0a58450ea39dafad85cfaaacdfab3e1c6a52": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_burjuyinvest",
-      "title_key": "palm springs какие юниты брать под рост",
-      "url": "https://t.me/burjuyinvest/5936",
-      "item_id": "8cc29a7db46a1140d15af76cf168e4a9264b6e4f"
-    },
-    "76e4b983817c742c41c6fa3fc9c5b7f6717c65f3": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_zdorovo",
-      "title_key": "дубай здорового человека pinned a photo",
-      "url": "https://t.me/dubai_zdorovo/7022",
-      "item_id": "cb1c38cc33eb504067088a5dd8e0104c3d3ccb16"
-    },
-    "5afb7d8ed126505b8e25d9b21361c47362daf09f": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_zdorovo",
-      "title_key": "открыть бизнес в оаэ полдела а сколько стоит его содержать",
-      "url": "https://t.me/dubai_zdorovo/7021",
-      "item_id": "893f5b5f3cc90e5fbbe62f14dc002e9ade469f56"
-    },
-    "aba8088c880468827224bad64cb55fd89810cf79": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dome_dubai",
-      "title_key": "вчера мы отдыхали с частным показом для гостей в абу даби и после основной программы заехали на yas marina",
-      "url": "https://t.me/dome_dubai/1539",
-      "item_id": "de38c97f52d41f7571d1baa30e7e0727424e9bab"
-    },
-    "48fec51b2eaf6c0e99d60af39be2c7b224c1dfd5": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "метро дубая продлят до аэропорта аль мактум к 2031 году объявил шейх хамдан",
-      "url": "https://t.me/dubai_media/5871",
-      "item_id": "ab466508b75a358b97dbc94b2feb3e62aca28a28"
-    },
-    "601b1a639b34f14d2d3085f240f694545f4e115a": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в абу даби стартовали трехсторонние переговоры россии сша и украины",
-      "url": "https://t.me/dubai_media/5870",
-      "item_id": "f29621ddcd7ddc6c95b7690016676a1fc049306a"
-    },
-    "63cda213cf440f6b66ececb430863c423e25516f": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "оаэ первыми в мире одобрили новое лечение заболевания почек",
-      "url": "https://t.me/dubai_media/5869",
-      "item_id": "38aaea71e9bddc503599636404259d21ce051c53"
-    },
-    "d32d084ef7b579439343d37221eaad634a6efd7b": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "трехсторонние переговоры россии украины и сша начнутся сегодня в абу даби в 11 50 по местному времени dubai_media",
-      "url": "https://t.me/dubai_media/5868",
-      "item_id": "51b936491b10b9a6d72bb56c9827dba947ce0371"
-    },
-    "ac83f8fbf9963fa01acbd98d4fb88678c824e20b": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "трехсторонние переговоры россии украины и сша начнутся сегодня в абу даби в 11 50 по местному времени",
-      "url": "https://t.me/dubai_media/5867",
-      "item_id": "1cbca13b4cda8402ebe566136d8066d9b642f824"
-    },
-    "adb1c6acdc6287f5d8b78170f55247ab83505414": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в дубае открыли пешеходный мост от метро burj khalifa dubai mall до coca cola arena",
-      "url": "https://t.me/dubai_media/5866",
-      "item_id": "b52d0bc2a727abed7bab99c87443bf407a94ebd6"
-    },
-    "5726373c12e1056afe97866943372f837b9b3535": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "в оаэ ожидаются сильные дожди и ветер до 50 км ч",
-      "url": "https://t.me/dubaihighlights/6469",
-      "item_id": "9cf38c8e05867856340d1aa4626057da6d887552"
-    },
-    "72fc259ec75208a92fc20ad2cac1f06e2137cc64": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "сегодня 10 ноября в столице оаэ стартует новый раунд трёхсторонних переговоров по урегулированию конфликта в украине",
-      "url": "https://t.me/dubaihighlights/6468",
-      "item_id": "15e4fc912065be6110160b4343af93b5ffd8c93c"
-    },
-    "c72c2f41244e8cb14f9ee61aed9ab7cbe2b8089f": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "в абу даби ожидаются трёхсторонние переговоры россии сша и украины российская делегация уже направилась в столицу",
-      "url": "https://t.me/dubaihighlights/6467",
-      "item_id": "5abe3a5ecb7b50b1dd9a804ca51bf8c100a988a9"
-    },
-    "6fe216662f0a27d5e74bfb735592fd1e46afdc31": {
-      "first_seen_at": "2026-11-10T10:46:53.570081+00:00",
-      "source_id": "tg_dubai_pike",
-      "title_key": "общий сбор хотим собрать подборку pet friendly мест и локаций дубая и будем рады вашим рекомендациям",
-      "url": "https://t.me/dubai_pike/9394",
-      "item_id": "22c6fe236a42cc9db970bb3e2f8d66902ad3032d"
-    },
     "55653ae843899913e4d904896b98adae96f4fb74": {
       "first_seen_at": "2026-11-10T16:16:55.150817+00:00",
       "source_id": "zawya_real_estate",
@@ -31213,6 +30835,244 @@
       "title_key": "emirates palace дворец за 3 5 млрд",
       "url": "https://t.me/whitewilldubai/9585",
       "item_id": "32b8b9cf7324adbe73b16b20a8d3bb9d5b23d78f"
+    },
+    "4e8799b03337b29608b220ca469d9d301bce97b8": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "abu dhabi s taqa issues 750mln blue bond privately",
+      "url": "https://www.zawya.com/en/multimedia/videos/abu-dhabis-taqa-issues-750mln-blue-bond-privately-416493",
+      "item_id": "d2ed73014f62fec91fd2e503521f519875fff484"
+    },
+    "13f44cdf8f4b8026635f0494ef9798ae0ca58c66": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "property_finder_blog",
+      "title_key": "living in ayal nasir is this deira neighbourhood right for you",
+      "url": "https://www.propertyfinder.ae/blog/living-in-ayal-nasir",
+      "item_id": "9be3f3035e8b51be8ff975e81fa58604a8fac9aa"
+    },
+    "4d92b1e474bf9ebc6fa57bd98f1a7492ff8ec81b": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "middle east war 11 things uae residents need to know etihad extends saudi flight cancellations iran us trade threats amid hormuz dispute just now 3 m read",
+      "url": "https://gulfnews.com/uae/middle-east-war-11-things-uae-residents-need-to-know-today-dec-25-2026-1.500796227",
+      "item_id": "b7f1e19a9300f666e0bbf5f8f4836f7f0204e0f0"
+    },
+    "f4dc789e186c57dd48ab9c05f62ed77f9a106558": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae rolls out ai powered mobile medical clinics 29m ago 3 m read",
+      "url": "https://gulfnews.com/uae/health/uae-launches-ai-powered-medical-clinics-initiative-targets-10-million-beneficiaries-1.500796229",
+      "item_id": "06250510be2723d2f2ce7defd06535c7bac21b40"
+    },
+    "14231110ffcd7042ccdc19c82a2dce39b8e19829": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "tailgating in abu dhabi you could be fined dh400 1h ago 1 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi-police-warn-of-dh400-fines-for-tailgating-and-blocking-overtaking-lane-1.500796170",
+      "item_id": "d34b22b29827a397547fa3239dca6fb91bd1ad27"
+    },
+    "aaf13ce6d0ef6aa57f0b3e14f43fe7e76961a30e": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai foster care leave who gets 60 days off 1h ago 1 m read",
+      "url": "https://gulfnews.com/uae/dubai-government-foster-care-leave-explained-who-gets-up-to-60-days-1.500796149",
+      "item_id": "74d2cf0736567369dd454463485114a5efbf931a"
+    },
+    "bff8d4457e925c68ca9aab168511a05cfe14d733": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "saadiyat s new cooled walkway links top cultural sites 2h ago 2 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/cooled-walkway-opens-in-saadiyat-cultural-district-linking-major-abu-dhabi-attractions-1.500796114",
+      "item_id": "39048a11b2415bb137f32f622c205b1ebc55f227"
+    },
+    "b525344f3bf50ef306adea845ae620a9fa5beb6f": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "al dhafra book festival dh2 5m grant to buy books 3 m read",
+      "url": "https://gulfnews.com/uae/hamdan-bin-zayed-allocates-dh25-million-to-buy-books-for-al-dhafra-libraries-and-schools-1.500796044",
+      "item_id": "22a525756953856a4536ed8143506b588c485628"
+    },
+    "beb3d8c413896978792c2c07a51daaa7ed5618ff": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "why health resolutions fail and how to get them right 5 m read",
+      "url": "https://gulfnews.com/uae/health/why-your-new-year-health-resolutions-fail-and-how-to-get-them-right-in-2027-1.500796083",
+      "item_id": "e09810076d5ebd0722c9585e4296a5d8185ac74e"
+    },
+    "6e0dcd8459ba051157ada4c87c6dbe3514112a87": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "liwa festival 2027 badr al mashouh wins burnout title 2 m read",
+      "url": "https://gulfnews.com/uae/badr-al-mashouh-claims-burnout-title-at-liwa-international-festival-2027-1.500796034",
+      "item_id": "87b9982970502b1c62dd3e1d642d2a593291cced"
+    },
+    "55b7dc48d5fd5aea6008dfaca28f641674c6e6c9": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "gulf news readers share their liwa festival photos 2 m read",
+      "url": "https://gulfnews.com/uae/gulf-news-readers-share-their-liwa-festival-photos-1.500782237",
+      "item_id": "a69fe83d1e046064d80563428809a628b0dce10f"
+    },
+    "b6128e3ba29d3ff062b89005395ab774f7c1afb7": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai police honours officer for 18 years of service 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-police-honours-officer-after-18-years-of-dedicated-service-1.500796011",
+      "item_id": "741fbefd824fb99424173d949a26afbf46d0b48c"
+    },
+    "973c0eb68d1b6402b0044ee8c66b3d6ac54d4201": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "sheikh hamdan extends christmas greetings 1 m read",
+      "url": "https://gulfnews.com/uae/government/sheikh-hamdan-shares-christmas-message-of-peace-tolerance-and-coexistence-1.500796043",
+      "item_id": "677c26abaefccbd69f21f82c65e2cfdc10319c7b"
+    },
+    "9c3d93040368ff8be176925660358320c573ab02": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "adnoc l s agrees dh1 93b deal for four giant gas ships 2 m read",
+      "url": "https://gulfnews.com/business/energy/adnoc-ls-to-buy-four-giant-gas-carriers-in-dh193-billion-fleet-expansion-1.500796050",
+      "item_id": "7bd77bca0b15663097c5a6162627eab7badb3b9f"
+    },
+    "9baffd42fe62386dc1aefa66000a839dd4f4f6a3": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "gulf news readers share their christmas celebrations 11 m read",
+      "url": "https://gulfnews.com/uae/gulf-news-readers-share-their-special-christmas-celebrations-1.500791637",
+      "item_id": "9e02cb00286a9ba4bd70712589753eefbe62e9e2"
+    },
+    "5ee70b3201f2fca45f932f7376417ca14efac6de": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "ras al khaimah is hosting a massive free art festival next month",
+      "url": "https://whatson.ae/2026/12/ras-al-khaimah-is-hosting-a-massive-free-art-festival-next-month",
+      "item_id": "e4218d307d1350f2ae403064cf34133fe7ab4c67"
+    },
+    "6f1457843d00f11ca73f1f6720da6036daec1cf2": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "билеты на главную новогоднюю ёлку в дубае уже в продаже",
+      "url": "https://t.me/uaegeneralnews/18526",
+      "item_id": "ed67681b4ef82aa317c73d2f073a1d5504b42343"
+    },
+    "d3fd6e9bf9b766582ba76a2981cf1d8a073d4d89": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "президент оаэ опубликовал поздравления с рождеством",
+      "url": "https://t.me/uaegeneralnews/18525",
+      "item_id": "5e6f229ea8e3eda0a7be8026edfccb42a93a42bf"
+    },
+    "9054f326a637673d899874951730d30c5643e9d0": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ приветствуют рождественское перемирие",
+      "url": "https://t.me/uaegeneralnews/18524",
+      "item_id": "c0337a9c9c58e1cf4ee6a8fa809a8592f157675f"
+    },
+    "2b67832a224e1203681317bab08329e3a9642668": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в дубае запустят 42 новогодних салюта на 33 площадках",
+      "url": "https://t.me/russianemiratesnews/29300",
+      "item_id": "157662236ca2ddaa72816314665c75b5dd51b1f5"
+    },
+    "1b9bf564ba26c0642cb29eb3014e7db2077d8819": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "новогодняя ночь 2027 валерий меладзе в mandarin oriental jumeira dubai",
+      "url": "https://t.me/russianemiratesnews/29299",
+      "item_id": "bc20ba9728e704e3a2311ed6fa197219853dd66f"
+    },
+    "3ac64e3e92b046ae68c6b2f2018433cf522c2f67": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в новый год метро дубая будет работать без перерыва почти двое суток",
+      "url": "https://t.me/russianemiratesnews/29296",
+      "item_id": "03b921c4f4e3d2df582cc63e682af8cbbdc3d8e0"
+    },
+    "1a0ce730135a2b5bb82636d6e0a01fa36fd64b5d": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "продовольственный банк оаэ распределил более 30 млн порций еды за 2026 год",
+      "url": "https://t.me/dubaimap/15268",
+      "item_id": "6fd15ccc2505ef577ba81049fdde41297508bc86"
+    },
+    "cb7de89d285f367b3142de59d3ca6edc4c5cfd58": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "президент оаэ шейх мохаммед бин заид и правитель дубая шейх мохаммед бин рашид поздравили христиан с рождеством",
+      "url": "https://t.me/dubaimap/15266",
+      "item_id": "5701087abcc1b2d9278a187095990e2f7334c43a"
+    },
+    "6566d4462c4d606a5dd0ce92bff80833ac5578d5": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_burjuyinvest",
+      "title_key": "в дубае сокращают срок уведомления о выселении арендатора с 12 до 3 месяцев",
+      "url": "https://t.me/burjuyinvest/5965",
+      "item_id": "0d3858b3882fa6593f0350651afc18738111b43b"
+    },
+    "072d84fd7560cb696bb908fe8990f1afc3fd16e1": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_kstati_dubai",
+      "title_key": "в рас эль хайме скончалась женщина которая по оценкам её семьи прожила около 120 лет",
+      "url": "https://t.me/kstati_dubai/3077",
+      "item_id": "e175e7c45eae91bfe587511c01ed66eae17d7af3"
+    },
+    "fd29e2af069fca3880398cf5ec8e6c49717d21f5": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_kstati_dubai",
+      "title_key": "в новогодние праздники дубайское метро будет работать 45 часов без перерыва с 05 00 31 декабря до 02 00 2 января а",
+      "url": "https://t.me/kstati_dubai/3076",
+      "item_id": "11116aa0261b3e214b60409336d669afaaa8a3f5"
+    },
+    "5dcbb410896e450883426453b714f085086bab1f": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubai_zdorovo",
+      "title_key": "rta спрашивает горожан чего им не хватает возле станций метро",
+      "url": "https://t.me/dubai_zdorovo/7290",
+      "item_id": "504c83511e10f9492c4d18f576e11efe6b6186ca"
+    },
+    "e21937d52113a878ce19295a997f2d5dae1bc5f7": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "деревня шис в шардже вошла в число лучших туристических деревень мира",
+      "url": "https://t.me/dubai_media/6254",
+      "item_id": "ebda9293b54c1ddce5e0a08a6489fa6cacf52dbb"
+    },
+    "efe3a977898d1dcd4f65a7d4a93d0db6561721e4": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в оаэ объявили выходной на новый год для всех жителей 1 января 2027 года праздник выпадает на пятницу поэтому",
+      "url": "https://t.me/dubai_media/6253",
+      "item_id": "e904b89409d38805a492a8e244a259ceecce034b"
+    },
+    "73a61f065e036530aa3de26e708e112fd0b6180c": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "население дубая выросло на 278 тысяч человек за 2026 год",
+      "url": "https://t.me/dubaihighlights/6690",
+      "item_id": "1cb037a73e66d3e9ef8f7723acd58be2cb85025e"
+    },
+    "f5e58a80a0666c61b98ddef5cad54997b0c94fea": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "даже в городе где вместо снега солнце и пальмы случаются рождественские чудеса пусть ваша жизнь будет наполнена",
+      "url": "https://t.me/dubaihighlights/6689",
+      "item_id": "af92f8b414b9a59143f17f437190f6c155aa64c1"
+    },
+    "52465cd52b4c6a3e3b169e74c358ed4e0db69789": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubai_pike",
+      "title_key": "ух ты в kinokuniya в dubai mall работает бесплатный сервис упаковки подарков при покупке",
+      "url": "https://t.me/dubai_pike/9917",
+      "item_id": "ea959c96412d372be072777f7b55ea39c9f21511"
+    },
+    "c9ca5cb017eb6cbc60a1a2da0bb8b1a07d5912c5": {
+      "first_seen_at": "2026-12-25T15:34:52.565074+00:00",
+      "source_id": "tg_dubai_pike",
+      "title_key": "готовы к новому гарри поттеру",
+      "url": "https://t.me/dubai_pike/9911",
+      "item_id": "2ab1d0800e36b9ab4172a5531d6a2fcb133906f6"
     }
   }
 }

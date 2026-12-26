@@ -1,146 +1,6 @@
 {
   "version": 1,
   "items": {
-    "76d1e39dc7b669a844de1573f0c7e8981cb0c0d5": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "property_finder_blog",
-      "title_key": "who actually lives in the burj khalifa residents service charges running costs",
-      "url": "https://www.propertyfinder.ae/blog/who-lives-in-the-burj-khalifa",
-      "item_id": "a9e818d92afea35aed0099c86a0c4699dc9f2870"
-    },
-    "5286960a47fb722885acdf89092b0d7ae1f57f2b": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "diplomacy key to sustainable regional security gargash uae calls for collective action and cooperation 1h ago 3 m read",
-      "url": "https://gulfnews.com/uae/deterrence-diplomacy-key-to-sustainable-regional-security-anwar-gargash-1.500742956",
-      "item_id": "252fb6734fd3c81bedaf72b09f5d8bc07a8ff0ca"
-    },
-    "6d9416fc7dbea66302ae2bcba629d7ceb4a469b4": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "mohamed khalifa al mubarak receives hadrian award 1h ago 2 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/mohamed-khalifa-al-mubarak-receives-world-monuments-funds-hadrian-award-1.500742951",
-      "item_id": "038342c5ab0b505f627ca8b2b027ba73ff448e99"
-    },
-    "e8afbcc7c8768d06b17fe09fd7f56b6d39c2e522": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "number of emiratis in uae workforce up 404 since 2021 2h ago 2 m read",
-      "url": "https://gulfnews.com/uae/uae-reports-404-growth-in-emirati-workforce-and-109-rise-in-womens-participation-1.500742903",
-      "item_id": "6240190a180ac6cdd4aeb22bffcf38b76265d2e5"
-    },
-    "87f01df8895f175f711df9aaa7eb59c09a8af819": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "khaled hamdan review uae priorities at annual meetings 2h ago 1 m read",
-      "url": "https://gulfnews.com/uae/government/khaled-bin-mohamed-hamdan-bin-mohammed-discuss-uae-priorities-at-annual-meetings-1.500742784",
-      "item_id": "6ddf024ec604cc1a5129942d7d8c1241e66c1439"
-    },
-    "32d2b565fdbe0a35f0577e925d51adf4793445a1": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "sharjah lifts marriage grant salary ceiling to dh50 000 2h ago 1 m read",
-      "url": "https://gulfnews.com/uae/sharjah-raises-marriage-grant-salary-ceiling-from-dh30000-to-dh50000-1.500742667",
-      "item_id": "df12569b5c09943996c5f584fe21fa16611d2160"
-    },
-    "c3239a6bebf926099c3b2f6c65452a2aa7d48983": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae to offer 900 000 personalised genome reports in dec 2h ago 4 m read",
-      "url": "https://gulfnews.com/uae/health/khaled-bin-mohamed-approves-uae-genomics-masterplan-to-provide-900000-personalised-health-reports-1.500742890",
-      "item_id": "0ff41899c08435ed5bdbc51aa81e8498dfd61215"
-    },
-    "ddbc5c333c3528e9ab80e8df35c1098de594c4df": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "abu dhabi shoppers strategies for singles day deals 2h ago 3 m read",
-      "url": "https://gulfnews.com/lifestyle/abu-dhabi-shoppers-share-strategies-for-singles-day-deals-1.500742895",
-      "item_id": "0b5cb7c62c5823569c88b3484a8730b23583b097"
-    },
-    "8d9ccf1d055ef03c205a7d9c79401b26cea8aa6d": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "ai and vr bring emergency training to life in abu dhabi 2 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/ai-vr-and-remote-monitoring-feature-at-abu-dhabi-medical-congress-1.500742808",
-      "item_id": "5e56a9a3747c64565dc584b66f31f125d1740a16"
-    },
-    "403afa1037b78e5f3091118bf4479cbf3cb7f199": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "abu dhabi deploys ai driven drones as first responders 3 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-deploys-ai-driven-drones-as-first-responders-to-emergencies-and-disasters-1.500742700",
-      "item_id": "5e39121854269286d04b6101ce22944c6dfa9117"
-    },
-    "9d0979247f07134f6e8d15218a688cfec3eb65a3": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "war derails tim clark s emirates retirement plans again 1 m read",
-      "url": "https://gulfnews.com/business/aviation/emirates-president-tim-clark-postpones-retirement-plans-after-regional-war-1.500742871",
-      "item_id": "53db5861d0c7fc37a022a042bbbc20b486608080"
-    },
-    "7612e95f0daa8377960d11f0b021796e7a0f6e08": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "nominations open for dubai based global nursing award 2 m read",
-      "url": "https://gulfnews.com/uae/health/nominations-open-for-dubai-based-global-nursing-award-250000-prize-to-honour-healthcare-heroes-1.500742773",
-      "item_id": "1f795527a9b5e8797a043c68784e8dc5e7fdb153"
-    },
-    "6d6135d90cfbd6a34a2a3fcb98040f74c2b5b5f5": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "lifebot unveils medical command network in abu dhabi 3 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/lifebot-unveils-medical-command-network-at-abu-dhabi-military-medicine-congress-1.500741698",
-      "item_id": "f5572ec869e2c3d1918ef745991013e683125c24"
-    },
-    "46cc2fc496cc8cc356d33c716c66c8a6186e0151": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "us hails ukraine talks in uae as very productive 3 m read",
-      "url": "https://gulfnews.com/world/europe/us-hails-ukraine-talks-in-uae-as-very-productive-1.500742768",
-      "item_id": "a3c42a85b8a172a182cbf387e1180bbf8bc7498d"
-    },
-    "2aeacc5da052edf4457e83a6e2311bb103e056d1": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "oksan group showed texbrick walls made from textile waste at downtown design 2026",
-      "url": "https://dubaiedited.ae/oksan-group-showed-texbrick-walls-made-from-textile-waste-at-downtown-design-2026",
-      "item_id": "d4a2e83ffb249f058bf779c460a79fb75c960f79"
-    },
-    "b955b9a86a02ae1e9e17e1338b2792b3b7a94f67": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "tg_uaegeneralnews",
-      "title_key": "после российско украинских переговоров мединский посетил шахматный турнир в оаэ",
-      "url": "https://t.me/uaegeneralnews/18156",
-      "item_id": "6a0a4433a9219bb42db46bf92e838526a179dbf3"
-    },
-    "e77ab5526b5d03288b8dbd8cd07bf89deb7b8de4": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "tg_russianemiratesnews",
-      "title_key": "лидеры оаэ поздравили индуистов с праздником дивали",
-      "url": "https://t.me/russianemiratesnews/28696",
-      "item_id": "554966a73c33569b75442fcf20799e555d4f8523"
-    },
-    "8899e45726d90805a76a54467dfc6f8b0017c3dd": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "tg_probrokerae",
-      "title_key": "ребят всем привет",
-      "url": "https://t.me/probrokerae/983",
-      "item_id": "fc0872c6e511be9d91ddb0bed305d93d46d5bdd3"
-    },
-    "3459a40286d189a3fc3bb41f081104114d783401": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в территориальных водах оаэ сегодня атаковали судно нефтяной компании adnoc",
-      "url": "https://t.me/dubai_media/5874",
-      "item_id": "c52d6dc7c805acea50fa8389ef469dd44faecc61"
-    },
-    "4d49a88f464514e33d2a7e84e472262ac23810ac": {
-      "first_seen_at": "2026-11-10T19:12:48.681331+00:00",
-      "source_id": "tg_dubaihighlights",
-      "title_key": "10 ноября судно компании adnoc logistics services получило повреждения в результате атаки в территориальных водах оаэ",
-      "url": "https://t.me/dubaihighlights/6473",
-      "item_id": "941908e7e03362d4a3bfcff5b49e206456e5dc63"
-    },
     "901110e3d8e9ab3984240ee483e27cd4f8203481": {
       "first_seen_at": "2026-11-11T10:20:27.080124+00:00",
       "source_id": "zawya_real_estate",
@@ -30870,6 +30730,328 @@
       "title_key": "в абу даби открыли охлаждаемую пешеходную дорожку между музеями острова саадият",
       "url": "https://t.me/dubai_media/6257",
       "item_id": "a3ae24c1aadd23088ab4684fbb1852c1804b52cf"
+    },
+    "687b996a61f1d3132a16446fc2ceda2c1e47e0fa": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "saudi stock market eyes 2027 rebound amid geopolitical risks",
+      "url": "https://www.zawya.com/en/economy/equities/saudi-stock-market-eyes-2027-rebound-amid-geopolitical-risks-3229354",
+      "item_id": "f7829801cf48621daf48f2d602a04f066d9c1e51"
+    },
+    "94444044dc6cdb53fba67f21d9f6084e526dc5ff": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "dubai listed shuaa signs pact to trim debt by more than 85",
+      "url": "https://www.zawya.com/en/capital-markets/banking-and-insurance/dubai-listed-shuaa-signs-pact-to-trim-debt-by-more-than-85-3229403",
+      "item_id": "52ca3cc451d3789b9aac3f70fc820000f1b24f90"
+    },
+    "462c05bb740dc85e74df6cb1d8294bc79b150e71": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "alkhorayef petroleum in talks with advisors to list on saudi bourse report",
+      "url": "https://www.zawya.com/en/capital-markets/energy/alkhorayef-petroleum-in-talks-with-advisors-to-list-on-saudi-bourse-report-3202780",
+      "item_id": "3e55ef126554e163683043efa4d0c493f9a2fb25"
+    },
+    "9f10722038d780313e5896e0118e113946531622": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "gold heads for third straight weekly loss on fed rate hike concerns",
+      "url": "https://www.zawya.com/en/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns-3229249",
+      "item_id": "46798491954eff941749a93ed16d9e68b05fa42d"
+    },
+    "ae48e76e43b4186734d664b67560c5afecb1efc4": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "kpmg global bosses approve bailout of australian business ft reports",
+      "url": "https://www.zawya.com/en/world/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-3228153",
+      "item_id": "3db5ad45a7be44f800ade5b5a35237cf082906c1"
+    },
+    "55fc1cf54ba756402c3572ddca43e43067a187b2": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "soybeans end lower but set third weekly gain wheat corn ease",
+      "url": "https://www.zawya.com/en/business/soybeans-end-lower-but-set-third-weekly-gain-wheat-corn-ease-3229230",
+      "item_id": "a0f9e7d6946025434341e9a9e5ea7e9e31826237"
+    },
+    "ae03b21efcb64eb8797090cfb8995e5e0d6f9199": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "qatar s payments market to reach over 13 84bln by 2031",
+      "url": "https://www.zawya.com/en/economy/qatars-payments-market-to-reach-over-13.84bln-by-2031-3237766",
+      "item_id": "ac1e9c5291e40d9c3738cb187d9cf93d6933e3a3"
+    },
+    "28b7f5d84fdcd55e9359fb8b459dbda7daee66e0": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "2026 mega projects metro lines roads future mobility major transport energy and water projects advance across the emirates in 2026 46m ago 3 m read",
+      "url": "https://gulfnews.com/uae/dubai/new-metro-lines-72-bridges-and-flying-taxis-how-the-uae-is-building-its-future-1.500796607",
+      "item_id": "37285d9d394d6a08e314718a272dd802160ec258"
+    },
+    "a6f21f5f488d051ac0270eeaa63ab1bd2e2a7c9f": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "what uae families look forward to this 2027 1h ago 5 m read",
+      "url": "https://gulfnews.com/uae/people/what-uae-families-are-looking-forward-to-in-2027-1.500796590",
+      "item_id": "79357da7455591468560dcef07f9fdbf677e515c"
+    },
+    "6fa7b9cb1cbbeef8da6c9d77fd6fe454b27f3b8b": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "these expats can exchange their driving licence in uae 1h ago 3 m read",
+      "url": "https://gulfnews.com/living-in-uae/transport/dubai-driving-licence-exchange-eligible-countries-full-list-1.500417827",
+      "item_id": "4ecce5aacabc5f1e5a6dbdb6038e85340e8de16b"
+    },
+    "2cac0b933745c176f984cbb17086767ee500757a": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae introduces system to prevent medication errors 1h ago 2 m read",
+      "url": "https://gulfnews.com/uae/health/uae-introduces-smart-system-to-prevent-duplicate-prescriptions-and-protect-patients-1.500796574",
+      "item_id": "3ac88ded8498890c59193038c3bd85792a64a387"
+    },
+    "7f1825ba1755ea299c6ea4038e3e0723c9ff52a8": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae sick leave free attestation in seconds 1h ago 3 m read",
+      "url": "https://gulfnews.com/uae/health/uae-clarifies-sick-leave-rules-free-attestation-six-conditions-and-eligibility-1.500796564",
+      "item_id": "79bae5531430831ecdeaea9853d736f8c9e33ccb"
+    },
+    "86835787472978d8272971c70273fb9e4b769cd3": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "weekend digest uae rules for 2027 and more 2h ago 6 m read",
+      "url": "https://gulfnews.com/uae/weekend-digest-uae-rules-for-2027-canada-immigration-crackdown-1.500796489",
+      "item_id": "fd8ae1e7b67fe1f6635e084d2a3c033f05089666"
+    },
+    "6a0a410902093d76e270bcab08f8df615c273af2": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "al wahda stuns shabab al ahli in uae pro league 2 m read",
+      "url": "https://gulfnews.com/sport/football/al-wahda-stuns-shabab-al-ahli-ending-their-winning-streak-in-uae-pro-league-1.500796382",
+      "item_id": "85e598c5432aff48aaf3a0af2dfd37f92089125a"
+    },
+    "a67513cffd35afb058dcbcad15bce6116b53939a": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae urges vital sectors to be on alert for cyberattacks 2 m read",
+      "url": "https://gulfnews.com/uae/government/uae-urges-government-and-private-entities-to-be-on-high-alert-against-cyberattacks-1.500796438",
+      "item_id": "6ac98233df94c55acff566db0faea1f2d959ce9e"
+    },
+    "b6f72be88dfc0f4fede6200520984f730a597ce2": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae rain chances ahead of new year s eve 2 m read",
+      "url": "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-6c-rain-possible-ahead-of-new-years-eve-1.500796424",
+      "item_id": "ec6351041a4a3d954ffb11a5f0465058686cdeaf"
+    },
+    "531745d1a3e0cdb74681ef43e8afcb7bcce15cee": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai to celebrate new year with 80 000 workers 3 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-new-year-celebrations-80000-workers-set-for-two-day-event-1.500796398",
+      "item_id": "a1e67a2fcfd53890a955ff02fe30cd5a6f980f7b"
+    },
+    "ebd0c85d26f3e26bc27cb1aa9a693b76dd5a11c2": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai clinic ordered to pay dh50 000 over facial injury 3 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-woman-wins-dh50000-after-cosmetic-treatment-leaves-facial-scar-1.500796394",
+      "item_id": "1eeb5699316fc457a2988c387f78d0d514fd4800"
+    },
+    "1b5f85f3c81fb545ec6e29dcd5c1811b1fb76d06": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae condemns drone strikes launched from iraq at kuwait 1 m read",
+      "url": "https://gulfnews.com/uae/government/uae-condemns-drone-strikes-launched-from-iraq-at-kuwait-1.500796358",
+      "item_id": "fc951bc82ca3fa3e72f6c45bd5b1d224bf1456b0"
+    },
+    "4725e8a32b23e728d74409b8c3e6bb28d2508f01": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae launches tool to make government purchases faster 3 m read",
+      "url": "https://gulfnews.com/business/banking/uae-introduces-punch-in-to-simplify-government-procurement-1.500796301",
+      "item_id": "00aa38755f3377ce26fd13f13b1b2f8c990f7b1a"
+    },
+    "6400495ec849a03d1c480030b5e8d5de8a8e5ac7": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "platinumlist_dubai_calendar",
+      "title_key": "dolphin seal show dubai dolphinarium",
+      "url": "https://dubai.platinumlist.net/event-tickets/dolphin-seal-show-dubai-dolphinarium",
+      "item_id": "3bf7862927bc45ddfb3d9f2254ce63faff329bcf"
+    },
+    "94ed930df8074c71bc4950ce2e807caf6d34dac2": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "will fuel prices drop in the uae in january 2027",
+      "url": "https://whatson.ae/2026/12/will-fuel-prices-drop-in-the-uae-in-january-2027",
+      "item_id": "4d536d13e1e031263b5db99fcf7419f1c2a20b1f"
+    },
+    "37ee23e643cd0a20690a1db04c5b8533ec02d7f9": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "dubai reduces tenant eviction notice from 12 months to 3 months",
+      "url": "https://whatson.ae/2026/12/dubai-reduces-tenant-eviction-notice-from-12-months-to-3-months",
+      "item_id": "106bd082288dfc54afb1f1232bb83ead9055e415"
+    },
+    "072ade6964b1569b609c1c3af160c8271bbdd4b9": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "новый год в сыроварне",
+      "url": "https://t.me/uaegeneralnews/18533",
+      "item_id": "c5272899c3f9635f6f6d7426d7d193839be137ab"
+    },
+    "b5acf24c0343f1ffdf760326a068bace7ff6c2e6": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в дубае предлагают бесплатные билеты на соревнования спецназа",
+      "url": "https://t.me/uaegeneralnews/18532",
+      "item_id": "e4b6ce5ee8cff2e9ee3d637f3ffc19877f590766"
+    },
+    "4b71535064117f332b83b7c46120c175f4957fd1": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в дубае опубликовали календарь массовых мероприятий на январь",
+      "url": "https://t.me/uaegeneralnews/18531",
+      "item_id": "07aa5688035ad1e3a04ee9716f6b730bcf3507bf"
+    },
+    "cfbf1f18269ff9ef1399117e46bf96caa78027e6": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "численность населения дубая выросла на 6",
+      "url": "https://t.me/uaegeneralnews/18530",
+      "item_id": "2674568a589dbc6428bf174c60801ee800d38be7"
+    },
+    "9a9e648cc8300853d918177a4f2c24c62edb6857": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ изменили правила освещения мероприятий",
+      "url": "https://t.me/uaegeneralnews/18529",
+      "item_id": "6bb7cb2cc5def227063db409a7d282e52ca2f85c"
+    },
+    "d0ed87a9060a51d0bce238f0db97b78702a23f6b": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в дубае опубликовали о штрафах в новогоднюю ночь",
+      "url": "https://t.me/uaegeneralnews/18528",
+      "item_id": "79c8da724e8ad8a6fbace45333747a1a04a3231e"
+    },
+    "0470b947787864693d58a9e8df88d409707a1d58": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ учредили два новых национальных праздника",
+      "url": "https://t.me/uaegeneralnews/18527",
+      "item_id": "a014edd3ad86dd2c680b40d42dc3acb3c985dfe5"
+    },
+    "ee8da9afbda74271f809570cbe06bf78f559c1ba": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в школах оаэ вводят новые правила для учеников",
+      "url": "https://t.me/russianemiratesnews/29341",
+      "item_id": "03e6e2b2af53eb37e93c4c1335d2ab8842b4be59"
+    },
+    "ded5fc4d5d901b815364ca9c4f102d06579f570d": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в абу даби запустили сервис мгновенного страхования для мсп",
+      "url": "https://t.me/russianemiratesnews/29340",
+      "item_id": "c310accb06e7288ecd734156d3e1eb8915bfcc56"
+    },
+    "fe3dd1be1dcfcb55494acb69fb845ec118c296c8": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в дубае представят свод правил для индустрии долголетия",
+      "url": "https://t.me/russianemiratesnews/29308",
+      "item_id": "5ba483602683fe6832a8fd8e6fd0011cdb7c3f82"
+    },
+    "80a6cd658aa0e011d6db79933137708572c45ed0": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в оаэ изменили правила досрочного освобождения заключенных",
+      "url": "https://t.me/russianemiratesnews/29306",
+      "item_id": "6520a6e2dfdc199fe05f6aca5ee24b5a5e39ff16"
+    },
+    "cbfcf4cf6391793647ef5349bfe32f82d7c0d95d": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в оаэ выпустили уникальные паспорта",
+      "url": "https://t.me/russianemiratesnews/29305",
+      "item_id": "2638b1565ef0a7491e9c6e316f7171d06d880642"
+    },
+    "96aaea2becfda054b6efe87b5c8227bdf436b37a": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "из столицы оаэ запустят прямые рейсы на мальту",
+      "url": "https://t.me/russianemiratesnews/29304",
+      "item_id": "7d25cde512d5f775822a4021954b7cc67f37337b"
+    },
+    "e57e0a2de28b1a3a0862df73015e2f5294ba88b5": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "над оаэ взойдет рождественская суперлуна",
+      "url": "https://t.me/russianemiratesnews/29303",
+      "item_id": "4b4c3f86ceb65e454cf496d65a4c6dbbed7307bb"
+    },
+    "3345819d2cbd8303f941100865b01f5a16362451": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "полиция абу даби напоминает не прижимайтесь и не мешайте обгону",
+      "url": "https://t.me/dubaimap/15272",
+      "item_id": "a9bcf6acb8f0f5000cad14dd1e4b2075409b5e00"
+    },
+    "ae728c116434fcaed320bb08e2f2db2636eaf1e1": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "российское архитектурное бюро представило проект километрового небоскрёба треугольник ориона для дубая который",
+      "url": "https://t.me/dubaimap/15270",
+      "item_id": "4619b6eda9e57e2bba459cc9826141f7c70ddf9f"
+    },
+    "973ab561c80074624ab84d6603a9d460845e46e4": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_kstati_dubai",
+      "title_key": "в абу даби открыли охлаждаемую пешеходную дорожку между музеями острова саадият",
+      "url": "https://t.me/kstati_dubai/3087",
+      "item_id": "adca8576db4dd5670ae1a28485335981e0c05fc4"
+    },
+    "2cc7c4c1388a86fad6a0dc84dece6e56615035c2": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_kstati_dubai",
+      "title_key": "дубай готовится ко всем праздникам сразу",
+      "url": "https://t.me/kstati_dubai/3079",
+      "item_id": "fba74ea7a5f1a9b3d4cfd308bd9b1808bf9ef6f0"
+    },
+    "f9fb93d174bcd1eec9ced4553bf6b393b6e3af1b": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_dubai_zdorovo",
+      "title_key": "индекс оливье дзч сколько стоит нарезать салат на четверых в дубае",
+      "url": "https://t.me/dubai_zdorovo/7291",
+      "item_id": "473c1daa21bc4b1af66d94760cd0782e9e62071f"
+    },
+    "d04aa01d16ca1dcfca442194677beb12c66ac82d": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "фестиваль liwa открылся в пустыне оаэ масштабным шоу дронов в небе появились гигантский сокол полумесяц и флаг оаэ",
+      "url": "https://t.me/dubai_media/6261",
+      "item_id": "064e4b045fed8746df1195ea71f39ffa52c4d05a"
+    },
+    "faa51cf0c9cb8089cbb11f8f1be0ece4d7207e22": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в дубае предложили построить небоскрёб высотой 1 км из трёх наклонных башен",
+      "url": "https://t.me/dubai_media/6259",
+      "item_id": "274dea296b4b2bda7438a53ee23dff0bfa66ecb5"
+    },
+    "70cc8c25349a4de1f6cef91ad622a022374b9d0c": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в дубае изменили правила аренды",
+      "url": "https://t.me/dubai_media/6258",
+      "item_id": "92ba2a657c07593264bbd62acbee98dd734cc362"
+    },
+    "ca2c6f55cf12e7e1b778b37486a2a8871d38c255": {
+      "first_seen_at": "2026-12-26T09:26:35.929926+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "на фоне снижения мировых цен на нефть ожидается уменьшение стоимости топлива в январе 2027 года",
+      "url": "https://t.me/dubaihighlights/6691",
+      "item_id": "4efafb3bec13fd4184615154a603ab08512496c4"
     }
   }
 }

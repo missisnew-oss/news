@@ -1,76 +1,6 @@
 {
   "version": 1,
   "items": {
-    "b467c599ef910593ee430a8a643efb66f6869366": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "alshaya group opens 15 brand stores at aventura mall kuwait s newest shopping destination",
-      "url": "https://www.zawya.com/en/press-release/companies-news/alshaya-group-opens-15-brand-stores-at-aventura-mall-kuwaits-newest-shopping-destination-2277541",
-      "item_id": "89e21527536a2e14422d9789062759033c10aa0d"
-    },
-    "516f15d383dd75ee094909e9e253aed74883ca2d": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "hamdan bin mohamed condoles death of abdullah hamad sheikh hamdan offers solace to grieving family in al qarayyah area of fujairah just now 1 m read",
-      "url": "https://gulfnews.com/uae/hamdan-bin-mohamed-bin-zayed-offers-condolences-on-passing-of-abdullah-hamad-al-hafiti-his-wife-1.500748417",
-      "item_id": "304fa3a4d130b4a0b73b195d0e12b92db20949a7"
-    },
-    "1c492e04d6ca48aa8c849032fd2c2c54ff81ffd3": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "where to see the leonids meteor shower this week in uae 9m ago 2 m read",
-      "url": "https://gulfnews.com/uae/dubai/the-leonids-meteor-shower-is-happening-this-week-heres-where-you-can-catch-it-in-the-uae-1.500748412",
-      "item_id": "a30f8fb3be68177ea0f72e616adbe607590de972"
-    },
-    "08619bef0725e9f0ae753121cc52fcc2031a274e": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "tyrrell hatton crowned winner of dp world championship 1h ago 2 m read",
-      "url": "https://gulfnews.com/uae/dubai/mansoor-bin-mohammed-crowns-tyrrell-hatton-winner-of-dp-world-tour-championship-in-dubai-1.500748383",
-      "item_id": "0d71bd6f68c6556cfd78127d807775c20e33076f"
-    },
-    "88e12d850e027ae4b588d5ffbb08b9aea82584fb": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "middle east war 4 things uae residents need to know 2h ago 2 m read",
-      "url": "https://gulfnews.com/uae/middle-east-war-things-uae-residents-need-to-know-today-nov-15-2026-1.500748341",
-      "item_id": "b4071073bd1206df1f9b67229107ea4443f07ce5"
-    },
-    "ace2ef2169053f28191c9c1f0a3069f2626d67ac": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "fujairah crash visiting indian boy to be buried in uae 2 m read",
-      "url": "https://gulfnews.com/uae/fujairah-accident-funeral-of-fourth-indian-victim-13-year-old-boy-visiting-from-gujarat-to-be-held-in-uae-1.500748300",
-      "item_id": "cf4c7d988d50898b3a14d2fa875fbc5d120f4c36"
-    },
-    "38e480ae89243868023385540ae6de101062ae23": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai police reports near perfect public safety scores 2 m read",
-      "url": "https://gulfnews.com/uae/how-safe-is-dubai-police-reveal-999-daytime-safety-perception-score-1.500748298",
-      "item_id": "bf8c326867ed1b2bd3a45a1aed63d59d0df2ebf0"
-    },
-    "57ed947877ae146716a5719c1e3088dbe40257a0": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "erth dubai unveils first ten books in 100 book project 3 m read",
-      "url": "https://gulfnews.com/uae/dubai/erth-dubai-unveils-first-ten-books-documenting-lives-of-dubais-community-1.500748276",
-      "item_id": "7db1190e5c72a9b60e7f045fd21ae2ca853b8e6c"
-    },
-    "02ab5dcb8827fb447cd89f678329ae6f4f751271": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai s hope makers draws 21 000 entries in three weeks 3 m read",
-      "url": "https://gulfnews.com/uae/dh1-million-hope-makers-award-attracts-over-21000-entries-in-three-weeks-1.500748200",
-      "item_id": "66fa2eaef8a453c10afa0a81e2cde5a0bdcc29c3"
-    },
-    "639d6a946ee31b54e4e43ca8184749940ca9c9fe": {
-      "first_seen_at": "2026-11-15T18:23:27.897829+00:00",
-      "source_id": "tg_dubai_media",
-      "title_key": "в дубае можно выиграть кроссовки adidas выполнив 99 берпи за 4 минуты",
-      "url": "https://t.me/dubai_media/5917",
-      "item_id": "d247fbefbdc5ef2d80e688b08948bae4bf3b8244"
-    },
     "12079192a1aa3eb09c99246bc9f4274b659999fb": {
       "first_seen_at": "2026-11-16T10:38:35.910904+00:00",
       "source_id": "zawya_real_estate",
@@ -30387,6 +30317,111 @@
       "title_key": "три новых адреса абу даби с видом на персидский залив",
       "url": "https://t.me/whitewilldubai/9597",
       "item_id": "71e5d0f11e797aad90e3f1ad2247b93f17d14812"
+    },
+    "448126ff9fd451bf79eb73afbbdc368e095da296": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "heavy rain hits khorfakkan ahead of new year s eve temperatures set to drop significantly with winds reaching speeds of up to 50km h 45m ago 2 m read",
+      "url": "https://gulfnews.com/uae/weather/heavy-rain-lashes-khorfakkan-as-uae-braces-for-wet-and-windy-new-years-eve-1.500801009",
+      "item_id": "8cc0bede62cda58d89e63571976d145add58d2af"
+    },
+    "3c3f86a4a8ffb180a9244b60ff215a8038ef64e3": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "rushd to help newly legal adults to manage their wealth 50m ago 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/awqaf-dubai-launches-rushd-to-empower-newly-legal-adults-to-manage-invest-their-wealth-1.500800793",
+      "item_id": "7951372910808ba6a21a757da7979869b5bbd6b4"
+    },
+    "ed1a0d4c7efe03ffddf9190cac989723338f0d09": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "sharjah ruler receives message from kuwait s emir 1h ago 2 m read",
+      "url": "https://gulfnews.com/uae/sharjah-ruler-receives-congratulatory-message-from-kuwaits-emir-post-surgery-1.500801000",
+      "item_id": "b33d4c5b68975c36809c4e28ba19ae8cab0c11bb"
+    },
+    "789592a1aac4f6d7db10d3db1a91e059a9356599": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "update israel lauds uae decision to prosecute in flydubai case 1h ago 2 m read",
+      "url": "https://gulfnews.com/uae/israel-welcomes-uaes-decision-to-advance-criminal-trial-in-flydubai-terror-case-1.500800987",
+      "item_id": "8deda2ef66622914b2bad531f598a6c1e7272a5e"
+    },
+    "8538efb3d2b24c2cb26b80716130fdfcb6b12114": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "new year 2027 ajman announces fireworks at 5 spots 2h ago 2 m read",
+      "url": "https://gulfnews.com/uae/ajman/new-year-2027-ajman-announces-fireworks-at-five-locations-across-the-emirate-1.500800911",
+      "item_id": "1dcc6ed4db70f66e203caeda1e61202cb4297052"
+    },
+    "26ef3f26abac13bf2d7fcbc077448e7d8974dc7c": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "middle east war 6 things uae residents need to know 3 m read",
+      "url": "https://gulfnews.com/uae/middle-east-war-6-things-uae-residents-need-to-know-this-evening-dec-30-2026-1.500800772",
+      "item_id": "cd4d728b21064017e25d9cb3af138fcac8f5ca3a"
+    },
+    "14eaaad68588974ddd173a69b14b33f1aaeff7d6": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai police get 4 130 volunteers for new year s eve 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-new-years-eve-4130-volunteers-sign-up-to-support-police-1.500799488",
+      "item_id": "3c9e9c0c9adfb53342307f4f29ba6a0cf3c84e41"
+    },
+    "a3676b23bbad1e0105818080e01e9a244731eab8": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "sharjah to open restored heritage homes on january 19 2 m read",
+      "url": "https://gulfnews.com/uae/sharjah-to-open-restored-heritage-houses-in-heart-of-sharjah-on-january-19-1.500800796",
+      "item_id": "d73fdb25fce41b41f614f183d8a9189e74d56b51"
+    },
+    "ae0fd1c1485b930fa44acbae8c2377a8c77810bb": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "photographer s mission to show the abu dhabi mangroves 6 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/you-can-listen-to-nature-there-a-photographers-mission-to-show-the-abu-dhabi-mangroves-you-dont-know-1.500800681",
+      "item_id": "2ec3730054d7bbde2e6b0a86fced6101c3756297"
+    },
+    "57ca8eb97155054fb233eebca3e7b44d552f59eb": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "mohammed forms bot for charitable establishment 1 m read",
+      "url": "https://gulfnews.com/uae/dubai/c40ghcv-mohammed-bin-rashid-issues-decision-board-trustees-1.500800786",
+      "item_id": "1b74e692f9adb1e2662e8cf33f051fde4a8057c2"
+    },
+    "de839c59ec5847a0ae3c2ce9460baee14bf7d694": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "nye free shuttle buses in dubai all you need to know 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-rta-offers-free-shuttle-buses-for-new-years-eve-celebrations-1.500800780",
+      "item_id": "064f21e0bbee3fe11790653ef74037af53d1401e"
+    },
+    "b067e1350b379825e73a67ddfcd012857bc9f5f8": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "filipina builds abu dhabi craft community for strangers 5 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/filipina-in-abu-dhabi-builds-community-for-strangers-through-craft-workshop-1.500800751",
+      "item_id": "d0c9f3abd007c590dcadc2fb4fc39a66feeb7b67"
+    },
+    "e2b76cf787f044f55b253ac1503adc8b851fad1b": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "burj khalifa metro station is closing early on new year s eve",
+      "url": "https://whatson.ae/2026/12/burj-khalifa-metro-station-is-closing-early-on-new-years-eve",
+      "item_id": "cdbdf87a6e652edd1e8b33a428187b799e3230f6"
+    },
+    "2d25f4bd413163aaea474c955b033711173ee6fe": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "завтра в дубае запустят бесплатные автобусы которые будут доставлять посетителей к местам празднования с 16 00 до",
+      "url": "https://t.me/dubaimap/15295",
+      "item_id": "535ef55c8a0ae69e159b1286316801ade644f0fd"
+    },
+    "1699d99d9ee092ca51bdff93273f73c6a1b92ade": {
+      "first_seen_at": "2026-12-30T18:57:49.893839+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "более 4 000 волонтёров помогут полиции дубая в новогоднюю ночь",
+      "url": "https://t.me/dubai_media/6290",
+      "item_id": "c6d82a38a9b0e153e026e5b0bbb7247bc0a6355b"
     }
   }
 }

@@ -1,76 +1,6 @@
 {
   "version": 1,
   "items": {
-    "021f9813b3bbc3abec6bb569c6b941c421f227fb": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "mubadala centerbridge partners to acquire canaccord wealth for 1 54bln",
-      "url": "https://www.zawya.com/en/business/mubadala-centerbridge-partners-to-acquire-canaccord-wealth-for-1.54bln-2278206",
-      "item_id": "92c33b5615b678ba3ed9d388213dd29923bc8fa0"
-    },
-    "4e49861ed542e7ccdf9ab50698df1492f416f1bf": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "zawya_real_estate",
-      "title_key": "kout food group to introduce 7 brew drive thru coffee to kuwait",
-      "url": "https://www.zawya.com/en/press-release/companies-news/kout-food-group-to-introduce-7-brew-drive-thru-coffee-to-kuwait-2291999",
-      "item_id": "c9f7a435e214c463efa9ed8402d84e84989726ef"
-    },
-    "e649e737e2079faf1c3127eea2706bc222757fe3": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "middle east war things uae residents need to know saudi arabia reshuffles yemen military us deploys aircraft carrier oil dips below 95 3 m read",
-      "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-tonight-1.500749711",
-      "item_id": "7b9ed6a390ef5ac7bf455eab9a34dd9a4c21ea73"
-    },
-    "47134c4b4e0ea0fa3328e9c3c5480682b6457375": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "opening a firm in abu dhabi may soon take half the time 3 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/starting-a-business-in-abu-dhabi-new-reforms-aim-to-cut-waiting-time-by-53-1.500749690",
-      "item_id": "ce3bc782a02250f517041b77ad65d022fec69188"
-    },
-    "79ade2fcbd175c5493d420fd9472c3b30eb666ee": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae and venezuela seek to deepen bilateral ties 1 m read",
-      "url": "https://gulfnews.com/uae/government/uae-president-and-president-of-venezuela-discuss-strengthening-bilateral-ties-1.500749464",
-      "item_id": "75b6e954a42e9cb408c6a64059846d5c669ac4d7"
-    },
-    "1e179c2dec7ea8f07d3f08db7b68e1e3c1ca1dc6": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai police chief stop crime before it happens 3 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubai-police-chief-calls-for-smarter-policing-to-prevent-crime-1.500749634",
-      "item_id": "ca79d2a20d9f1e1e3e538c6e49f3bfa9ac39bb60"
-    },
-    "2e905da5b416cb8b27ab0713d3cb2efc65e1e110": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "whatson_ae_feed",
-      "title_key": "christmas day in dubai 2026 117 brunches lunches and dinners",
-      "url": "https://whatson.ae/2026/11/best-places-to-celebrate-christmas-day-in-dubai-2026",
-      "item_id": "b73b4e6e718747e59633b6ec93bf032bb546f16b"
-    },
-    "1bb4b0aed19f7d7e027336ad0df2646d55ce358c": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "jacadi paris holds its first private sale with hushday in al quoz from 20 to 22 november",
-      "url": "https://dubaiedited.ae/jacadi-paris-holds-its-first-private-sale-with-hushday-in-al-quoz-from-20-to-22-november",
-      "item_id": "ec50950b7bfc914ca49ef99fa414b85ee6f6646e"
-    },
-    "5486edd803a53b4a28c23fd5e8e594a02d18abc6": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "dubai atelier m monogram unveils the first of 50 g 3 0 iconic bespoke g class builds",
-      "url": "https://dubaiedited.ae/dubai-atelier-m-monogram-unveils-the-first-of-50-g-3-0-iconic-bespoke-g-class-builds",
-      "item_id": "2cd8b9989a628e307b376ee1d05911fffc1cd39f"
-    },
-    "f4fdd73cfabbd736b6660d003c5337c6a2bd7c1a": {
-      "first_seen_at": "2026-11-16T21:32:16.048436+00:00",
-      "source_id": "dubai_edited_rss_hub",
-      "title_key": "35th abu dhabi desert challenge hosts the world rally raid finale from 22 to 27 november",
-      "url": "https://dubaiedited.ae/35th-abu-dhabi-desert-challenge-hosts-the-world-rally-raid-finale-from-22-to-27-november",
-      "item_id": "a6164a775dc22c95ad6c899641464e6c454a0c27"
-    },
     "c8c055cbfccbd69b0f719af2d0df123285bdd3c9": {
       "first_seen_at": "2026-11-17T11:29:16.117968+00:00",
       "source_id": "zawya_real_estate",
@@ -30457,6 +30387,286 @@
       "title_key": "в global village весь мир объединяется чтобы поздравить вас с наступающим 2027 годом",
       "url": "https://t.me/dubaihighlights/6717",
       "item_id": "fd1719448b52a1b237c6c20ee06c36ad3ea1f2c4"
+    },
+    "e5d4fd9ce7221ee99587688bc1f31f226771d6e9": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "al akaria gets 133mln credit facilities to develop porta jeddah",
+      "url": "https://www.zawya.com/en/capital-markets/real-estate/al-akaria-gets-133mln-credit-facilities-to-develop-porta-jeddah-3391319",
+      "item_id": "9143b7aff996458c07f756ab2811446960cc3dc5"
+    },
+    "445b8b56aadffa69e9616386f6993da318c35033": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "video uae based aldar arada form jv plan 4bln development pipeline in abu dhabi",
+      "url": "https://www.zawya.com/en/multimedia/videos/video-uae-based-aldar-arada-form-jv-plan-4bln-development-pipeline-in-abu-dhabi-1468048",
+      "item_id": "2eead4df233d57ee2ca2d8bd3dc984971a684ced"
+    },
+    "56363b76c25450b325a4ff200024097123750b70": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "video gcc central banks raise interest rates after us fed rate increase",
+      "url": "https://www.zawya.com/en/multimedia/videos/video-gcc-central-banks-raise-interest-rates-after-us-fed-rate-increase-1000178",
+      "item_id": "defb86f283de2dc4f8e90bd67e13dd6fa298e3ab"
+    },
+    "b9072ede9a4f89ff37703096266d1cdf966670b0": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "dubai s economy sustains growth strengthens performance with real gdp reaching 65 12bln in q3 2026",
+      "url": "https://www.zawya.com/en/economy/dubais-economy-sustains-growth-strengthens-performance-with-real-gdp-reaching-65.12bln-in-q3-2026-3369457",
+      "item_id": "9ae579e5b3691928257c1366e2ded8e98150aed1"
+    },
+    "f70cabd8d29179835de956820a31ddf5956ae2c6": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "super sized global trade imbalances are a ticking time bomb mcgeever",
+      "url": "https://www.zawya.com/en/insights/super-sized-global-trade-imbalances-are-a-ticking-time-bomb-mcgeever-3340147",
+      "item_id": "a985d79dbe5aa3fba0c425e0f3d9f5f50b8ac49f"
+    },
+    "5b4f9f8941cb1a67828396a8cde61f9c222b83cd": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "saudi arabia s services exports soar to hit 15bln in q3 2026",
+      "url": "https://www.zawya.com/en/economy/saudi-arabias-services-exports-soar-to-hit-15bln-in-q3-2026-3380822",
+      "item_id": "d00e55ab9e38b2104845f22baad279a570370ecd"
+    },
+    "6c834f78540b78b9d27cda895941f1fc5a4010dd": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "egypt s cabinet reviews seven new free zones targeting 7 2bln in investment",
+      "url": "https://www.zawya.com/en/economy/construction/egypts-cabinet-reviews-seven-new-free-zones-targeting-7.2bln-in-investment-3380873",
+      "item_id": "4141a93e1ff1fb4a14469c8d937dd33a5ef71a3c"
+    },
+    "0f53f1600dd832eef5f59fc3d38289224e187f79": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "property_finder_blog",
+      "title_key": "living in tilal al furjan what families should know before moving",
+      "url": "https://www.propertyfinder.ae/blog/living-in-tilal-al-furjan",
+      "item_id": "d327037b4e0b20a4a8be6f207c5fd561b6cd9c76"
+    },
+    "0147456144183be067efe6f9a62c0887082a7ddd": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "ride an e scooter in the uae know the new rules from three year permits to road restrictions here is what every rider needs to know 12m ago 4 m read",
+      "url": "https://gulfnews.com/uae/transport/ride-an-e-scooter-in-the-uae-new-rules-take-effect-today-what-you-need-to-know-1.500802503",
+      "item_id": "464d03b17e3f3dde6929228a2bd9c0b9d50c478a"
+    },
+    "014b77a58ab0122a3e95832c3cc8275a1b0dcf94": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai records 2 75m journeys over new year celebrations 12m ago 2 m read",
+      "url": "https://gulfnews.com/living-in-uae/transport/dubai-records-275-million-passenger-journeys-during-new-year-celebrations-1.500802494",
+      "item_id": "c1cfbf0dde6b84158be669ce25006d2dcdcc24e5"
+    },
+    "48d8af27c494296eab90cdb445e6f03ba5c34903": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "al ain professor refuses to leave basketball 19m ago 5 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/as-long-as-i-can-play-i-will-not-stop-the-al-ain-professor-who-refuses-to-leave-the-basketball-court-1.500802449",
+      "item_id": "16f2f872f593eb8fe5e89c3fe44ef1fb88282baf"
+    },
+    "e4f81c463e96fd8f24cb3c6060594872e5b509d4": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae confirms recalled canned tuna not in local markets 26m ago 1 m read",
+      "url": "https://gulfnews.com/uae/health/uae-confirms-recalled-genova-canned-tuna-batches-are-not-in-local-markets-1.500802487",
+      "item_id": "4e0bd49464272ac543f4d60dec80d724d2e88c28"
+    },
+    "9dfacadc459ee97a47ebd3125ad4119358b9a0bc": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "which celebrities spent new year 2027 in dubai 28m ago 2 m read",
+      "url": "https://gulfnews.com/entertainment/dubais-star-studded-2026-finale-how-katy-perry-cristiano-ronaldo-and-bollywood-lit-up-the-uae-1.500802478",
+      "item_id": "84f02bb0416eaf8f27a9e08a93ddca04725edeb0"
+    },
+    "46d3bcf5b5c0877ef5089c3a0c5e48273d3c7755": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "gdrfa dubai launches strategy of resilience 2027 55m ago 2 m read",
+      "url": "https://gulfnews.com/uae/government/dubai-launches-strategy-of-resilience-2027-to-strengthen-immigration-and-border-services-1.500802394",
+      "item_id": "6ca6e77f69a093b53a7fe95fa0aac178d15e1d76"
+    },
+    "217cf2e44de8599c828cd65dc46ee0fae04934ff": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "watch rain hits uae more expected until midnight 56m ago 2 m read",
+      "url": "https://gulfnews.com/uae/weather/uae-weather-rain-hits-jebel-jais-temperatures-set-to-fall-further-on-saturday-1.500802458",
+      "item_id": "6425e4afab1341084f1b35390b3d2bfd94551bcc"
+    },
+    "c5ad6ae59f8e078a687d66a2ea809bcb2526cc83": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "families their pets ring in 2027 at yas bay abu dhabi 1h ago 3 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/paws-on-the-promenade-families-and-their-pets-ring-in-2027-at-yas-bay-abu-dhabi-1.500802437",
+      "item_id": "2c28c1c8363b27103b140162196027bf3937b550"
+    },
+    "5efa2a6e2b4826296d6f84ad22a2bd650925a147": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai clears 120 tonnes of new year waste by 7am 1h ago 2 m read",
+      "url": "https://gulfnews.com/uae/government/dubai-clears-120-tonnes-of-waste-from-new-years-eve-celebrations-by-7am-1.500802423",
+      "item_id": "fc070c23b9cb96c964f691341ebe37b8277afd81"
+    },
+    "07e4bac6a826670f3185e7e5bcda1a19a2b030dd": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai residents visitors embrace fresh starts in 2027 2h ago 4 m read",
+      "url": "https://gulfnews.com/uae/people/beyond-fireworks-dubai-residents-visitors-embrace-resilience-and-fresh-starts-in-2027-1.500802321",
+      "item_id": "c009716d9e7c3e67a8009a2bf47d07744447cbd0"
+    },
+    "8257922286b3aa5cf3b75f6050fba93f9d0f9a82": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "dubai adds 43 500 parking spaces in 2026 2h ago 2 m read",
+      "url": "https://gulfnews.com/uae/transport/dubai-adds-43500-parking-spaces-in-2026-expands-services-to-70-communities-1.500802380",
+      "item_id": "b6d859eb2a0310f0a2ac0a881bd54dd7641541a9"
+    },
+    "21f927ae09910a039be13f1228ed8ad3db8b544f": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "nine changes coming to uae schools in 2027 2h ago 5 m read",
+      "url": "https://gulfnews.com/uae/education/uae-schools-in-2027-nine-major-changes-parents-and-students-need-to-know-1.500802371",
+      "item_id": "b2ec16ff471a3e60c167b554c53ee7c98be5132b"
+    },
+    "994855abb0a918859516b37f59a787379de922a5": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae warns of up to dh1m fines for fake companies 3 m read",
+      "url": "https://gulfnews.com/uae/uae-warns-of-fines-up-to-dh1-million-for-using-fake-companies-to-bypass-labour-laws-1.500802353",
+      "item_id": "428826e57958aa60a19cf02a20a7601734d5d953"
+    },
+    "24db8f40989a8f10b916067d5042b5bcb535f021": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "watch ras al khaimah welcomes 2027 with record breaking fireworks",
+      "url": "https://whatson.ae/2027/01/watch-ras-al-khaimah-welcomes-2027-with-record-breaking-fireworks",
+      "item_id": "4747ccd425326f4b58384c82758239f1b355e375"
+    },
+    "e650230b41a6ff24aacdfb75940927da405ff749": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "veganuary 5 dubai restaurants making plant based dining delicious",
+      "url": "https://whatson.ae/2027/01/veganuary-5-dubai-restaurants-making-plant-based-dining-delicious",
+      "item_id": "4c93bd43a4502209bad2e3680c12f6b8262afa8d"
+    },
+    "7a6a7249c90474bd4305bee278005eee2db2ce66": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "happy new year watch burj khalifa welcome 2027 with spectacular fireworks",
+      "url": "https://whatson.ae/2027/01/burj-khalifa-fireworks-new-years-eve-2027",
+      "item_id": "cb302da81c7b9944a06c6e5b5660253cfe543235"
+    },
+    "cffbce9f644b537cc1c554aee392a0fdf39e2524": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "sheikh hamdan shares new year message as dubai welcomes 2027 as the year of resilience",
+      "url": "https://whatson.ae/2027/01/sheikh-hamdan-shares-message-as-dubai-welcomes-2027-as-the-year-of-resilience",
+      "item_id": "2409136b18b052dbc0b215e53d7838e7b59cb9bc"
+    },
+    "b1e7210938d7504a37ae3414491523d09c223501": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "just in uae fuel prices announced for january 2027",
+      "url": "https://whatson.ae/2026/12/just-in-uae-fuel-prices-announced-for-january-2027",
+      "item_id": "f9d0d9f8e57de1dddf97425581cee18e99dfeeee"
+    },
+    "624481ba4192795f8fe733271d9cb150898f6fae": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в столице оаэ открыли новую достопримечательность",
+      "url": "https://t.me/uaegeneralnews/18582",
+      "item_id": "80b8ffeed810c4cf09a95eaa16b9ef376379b6e1"
+    },
+    "e358e29e9b009c54a523812e7c69f75c3e81f0c2": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ анонсировали дни бесплатной парковки",
+      "url": "https://t.me/uaegeneralnews/18581",
+      "item_id": "1e9e66f104eaa58f97da610ffa7c03585c3fe239"
+    },
+    "8fa6caaa9c6e32b34c961fcb968841810d56c05e": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_burjuyinvest",
+      "title_key": "voilà le bordel mon toutou",
+      "url": "https://t.me/burjuyinvest/5971",
+      "item_id": "e7f7064ec641308747f27c1593f66885a16744f8"
+    },
+    "ee3896bd2e9fa639d387c3c3a4d5b367ccbc3e89": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_kstati_dubai",
+      "title_key": "риелтор без лицензии не получил комиссию через суд",
+      "url": "https://t.me/kstati_dubai/3100",
+      "item_id": "61bd6d9ad3ea4334a8d9ef03670378ba7bc68acb"
+    },
+    "d0024108fad33a231af146226e8a4dd303f6b055": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_probrokerae",
+      "title_key": "декабрь в дубае получился месяцем который легко прочитать неправильно если смотреть только на количество сделок",
+      "url": "https://t.me/probrokerae/1026",
+      "item_id": "6f7d2e4fbb1802be28a4214205c9e04e0140feea"
+    },
+    "7d52e1e2132798a55a15eaf2140243a0ec1acc00": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubai_zdorovo",
+      "title_key": "афиша на месяц от дзч январь в своём темпе",
+      "url": "https://t.me/dubai_zdorovo/7326",
+      "item_id": "c2a40d95159a87bfc97fbd7f2dc50b8d2dc9790d"
+    },
+    "2ab03cc5086c86f5ae3768600968e66ccd45f32b": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "президент оаэ встретил 2027 год посланием о мире и прогрессе",
+      "url": "https://t.me/dubai_media/6305",
+      "item_id": "9fd81484ec1bc28b5c504463ca2f3c2e10b93f0e"
+    },
+    "e67229f3aa6e282fec408b0308a626e10c19d08a": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "шейх хамдан поделился видео праздничных салютов в дубае и поздравил жителей с новым годом",
+      "url": "https://t.me/dubai_media/6303",
+      "item_id": "1c78ee9358e6021008e8159dc8e44c988e389259"
+    },
+    "265f0528279e5b64e6e5cbcccb5f792c138abff9": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в оаэ снизили цены на бензин с 1 января",
+      "url": "https://t.me/dubai_media/6302",
+      "item_id": "fee96ef641c332a71c3b2f297ba7679ff56572fe"
+    },
+    "173c099da2bd2828e69f09915632ed0b0c5035f6": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "с новым 2027 годом",
+      "url": "https://t.me/dubai_media/6301",
+      "item_id": "ecea128446b00bd5b473fd2e172a69aeed697b41"
+    },
+    "d0483f46a72b7a66c0cc87f3bda9106ff91075b6": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "оаэ встретили 2027 год мировым рекордом и грандиозными шоу",
+      "url": "https://t.me/dubaihighlights/6720",
+      "item_id": "758ec849db1372d949bafc2660fe0229560e2b13"
+    },
+    "059b93ac6e137ff572f3f19c1efa1c79b8e7877b": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "в оаэ с 1 января снизились цены на топливо",
+      "url": "https://t.me/dubaihighlights/6719",
+      "item_id": "65605e1bfafe9ee9934489887a045df64874f715"
+    },
+    "4b7da07f93f6defa709acde274863b221ec8b9c1": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "все кто мечтал увидеть cirque du soleil самое время",
+      "url": "https://t.me/dubaihighlights/6718",
+      "item_id": "d81d7913f3c0b950f2f65b6aa291a63e43a57ad6"
+    },
+    "f31ee378b166a1045d898edcb4fcb245e0a43865": {
+      "first_seen_at": "2027-01-01T10:41:50.760034+00:00",
+      "source_id": "tg_dubai_pike",
+      "title_key": "с новыыыыым гооооодом пусть он будет только лучше предыдущего",
+      "url": "https://t.me/dubai_pike/9941",
+      "item_id": "ce053a122323a76c834678dd34bce368ac129fc8"
     }
   }
 }

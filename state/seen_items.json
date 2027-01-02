@@ -1,97 +1,6 @@
 {
   "version": 1,
   "items": {
-    "8a35a43a226536bfa1693b50f6f55e68541f7c6f": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "tea bags help interpol expose drug trafficking ring interpol links 24 tonnes of ketamine to one network as meth spreads across the middle east 38m ago 4 m read",
-      "url": "https://gulfnews.com/uae/dubai/how-tea-bags-exposed-a-global-drug-ring-interpol-tells-summit-1.500751148",
-      "item_id": "d315c0244abba5116b30dc1f5a5ab4c2fc3e6d4e"
-    },
-    "d21b2aa67ddf0503e555ca1ac1638a6c1fe6015b": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "flydubai keeps riyadh and abha flights off until nov 27 57m ago 1 m read",
-      "url": "https://gulfnews.com/business/aviation/flydubai-extends-riyadh-and-abha-flight-cancellations-until-november-27-1.500751242",
-      "item_id": "a1ce2c97e7eab85effce72454c15c66342ba12ae"
-    },
-    "bfafd224913593e7100ab74cabd018ecab2d516a": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae president commends government meetings team 2h ago 1 m read",
-      "url": "https://gulfnews.com/uae/government/uae-president-praises-annual-government-meetings-team-1.500751123",
-      "item_id": "c9774c0605ea3d1932f59f2ba7266013d53aa933"
-    },
-    "6d5ad68a857613c74d0d83adccacc5d0912dbaf1": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "sharjah stages 15 days of uae national day celebrations 3 m read",
-      "url": "https://gulfnews.com/uae/sharjah-announces-15-day-programme-to-celebrate-uaes-55th-union-day-1.500751067",
-      "item_id": "d311a3a12f0ee8ace279366e19a30815fb7eee90"
-    },
-    "5a69442a95803ae207a8239ccd52ab41d0cfa76d": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "dubai police unveils new 314km h patrol superbike 2 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubai-police-adds-314kmh-bmw-superbike-to-luxury-patrol-fleet-1.500750856",
-      "item_id": "01fab479a3d93c0d4ceb83ecd30577205a3673e1"
-    },
-    "ca0c580337fdb6d1877f6243bbac51de4659ba09": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "man takes cattle steroids to build muscles heart fails 2 m read",
-      "url": "https://gulfnews.com/uae/health/man-secretly-takes-steroids-used-to-bulk-up-cattle-to-build-muscles-suffers-heart-failure-1.500750930",
-      "item_id": "f2bb7a4dbec22c6aa6cefd9427163b36536d7a3b"
-    },
-    "f689cb4d36ac3f4bfb87bcb1b369799d14135a78": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "abu dhabi has plenty to explore this winter 2 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/from-cultural-festivals-and-art-exhibitions-to-equestrian-events-and-outdoor-pop-ups-abu-dhabi-has-plenty-to-explore-this-winter-1.500750453",
-      "item_id": "1a64a98f35a9306d089ffab47422259f79e835d4"
-    },
-    "2b2cf474d3cad886cf97c0369f027950a747be17": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "uae traffic alert rta announces dubai road diversion 1 m read",
-      "url": "https://gulfnews.com/uae/dubai/driving-towards-abu-dhabi-rta-announces-sheikh-rashid-road-diversion-in-dubai-1.500750978",
-      "item_id": "83b300e4650867d10442cd940032a2a500f21682"
-    },
-    "76cd415b73ef0020e3b2d20e1323cab11a0f7fb9": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "emaar reveals new plans for burj khalifa s nye show 2 m read",
-      "url": "https://gulfnews.com/uae/dubai/dubai-new-year-2027-burj-khalifa-cirque-du-soleil-1.500750938",
-      "item_id": "eb7f335657a2ed1d3824d6af6a819d932858a735"
-    },
-    "c8211e3a8bdc4648f04c4f2d69c1988efd16e5da": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "gulf_news_uae",
-      "title_key": "auh museum to unveil public chosen names for specimens 3 m read",
-      "url": "https://gulfnews.com/uae/abu-dhabi/natural-history-museum-abu-dhabi-to-unveil-public-chosen-names-for-dinosaur-and-whale-on-anniversary-1.500750859",
-      "item_id": "b1e82e6d905a422c6698dc98104be39b1e913934"
-    },
-    "de342ac3e63f6fd11f37d5ce62c458cef7d6c8be": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "platinumlist_dubai_calendar",
-      "title_key": "fightgecko combat series 4 in dubai",
-      "url": "https://dubai.platinumlist.net/event-tickets/109568/fightgecko-combat-series-4",
-      "item_id": "a439d65c13739d3f1a3a61e7ef8e398f0a69053c"
-    },
-    "4245eaafd70f687f772ee79ad7a150b196dba2a1": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "thenationalnews выпустил статью про новые рестораны в оаэ",
-      "url": "https://t.me/dubaimap/14988",
-      "item_id": "119cdd8dcdde3c9743ed2b6f446c15fce82b68e4"
-    },
-    "6934751857c0473550eacaef9458493f933b0c90": {
-      "first_seen_at": "2026-11-17T20:22:22.526048+00:00",
-      "source_id": "tg_dubaimap",
-      "title_key": "etihad обновит салоны старых самолётов",
-      "url": "https://t.me/dubaimap/14987",
-      "item_id": "f0557f00e3ec7294ba52b5f2033a900f7e6aff88"
-    },
     "af28df896e18070728c75e4835e890942e327de5": {
       "first_seen_at": "2026-11-18T11:08:33.740026+00:00",
       "source_id": "zawya_real_estate",
@@ -30205,6 +30114,573 @@
       "title_key": "дубай встретил первый день 2027 года неожиданным дождём",
       "url": "https://t.me/dubai_media/6311",
       "item_id": "502b6e205050405c1650dddd65d704801df46e6a"
+    },
+    "52824c2a43acf5e21cfec9df32121a98912adf0f": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "saudi arabia raises more than 5bln to fund infrastructure projects",
+      "url": "https://www.zawya.com/en/capital-markets/saudi-arabia-raises-more-than-5bln-to-fund-infrastructure-projects-3481995",
+      "item_id": "2e1e2223492e429dae7365d3abeec7a071623406"
+    },
+    "0e67ad1439f43cc94ce2e2028732a3b3a8795461": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "video dubai s parkin to expand portfolio targets 166mln public parking revenues",
+      "url": "https://www.zawya.com/en/multimedia/videos/video-dubais-parkin-to-expand-portfolio-targets-166mln-public-parking-revenues-359165",
+      "item_id": "aa62c7bbdc2de23d675cb99cfbf176ed90cd9139"
+    },
+    "310e2984e270512943f26a6129556ced8f92b4cc": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "w capital dubai real estate records third highest annual sales in its history at aed 475bln in 2026",
+      "url": "https://www.zawya.com/en/press-release/companies-news/w-capital-dubai-real-estate-records-third-highest-annual-sales-in-its-history-at-aed-475bln-in-2026-3438080",
+      "item_id": "483787e8fc7d74ac4e5cf9de30279a17e6f4eee6"
+    },
+    "8e013d0236132bf09ea9a06457692eb35f0ee0bb": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "zawya_real_estate",
+      "title_key": "arabic language academy in sharjah marks its first decade with landmark scholarly projects and an international presence in 21 countries",
+      "url": "https://www.zawya.com/en/press-release/companies-news/arabic-language-academy-in-sharjah-marks-its-first-decade-with-landmark-scholarly-projects-and-an-international-presence-in-21-countries-3437560",
+      "item_id": "2d69111da6c4257bafdb330589fdf84bee909a6a"
+    },
+    "4612d4a7a5fa4d616f9f230474ac76e9dd3d89f2": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "emaar_press_releases",
+      "title_key": "terra woods at expo living by emaar 42 units",
+      "url": "https://www.emaar.com/en/properties/terra-woods-at-expo-living",
+      "item_id": "3f0c5696c979a5c3c40eaf8c7e63f4112d5799e0"
+    },
+    "775f4319d3cbbcba36a551ad36a0df1d9bd482d4": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "emaar_press_releases",
+      "title_key": "hillsedge at dubai hills estate 34 units",
+      "url": "https://www.emaar.com/en/properties/hillsedge-at-dubai-hills-estate",
+      "item_id": "3dfe321748fe724d5acd5bf583ba56c6a24e9e33"
+    },
+    "b9a3faa6450bfa3ca08fca0fe6fad97841e2f7cb": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "emaar_press_releases",
+      "title_key": "parkwood at dubai hills estate 30 units",
+      "url": "https://www.emaar.com/en/properties/parkwood-at-dubai-hills-estate",
+      "item_id": "2bc4d01d1c4c012da1de7689ec7d7f28296acf69"
+    },
+    "cdf10919540a4dd6c1bb10053ee895be6c393644": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae strongly condemns unprovoked iranian aggression one dead 13 injured as uae denounces iranian aggression and warns of retaliation 12m ago 2 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/uae-condemns-iranian-aggression-after-one-killed-13-injured-warns-of-response-1.500803334",
+      "item_id": "13c584774ce293246a8fe359422f050174a1c53e"
+    },
+    "2bc0a883461374dee5bd1daedcd4b735240d93fb": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "baps hindu mandir in abu dhabi closes temporarily 20m ago 3 m read",
+      "url": "https://gulfnews.com/uae/abu-dhabi/uae-on-alert-baps-hindu-mandir-in-abu-dhabi-closes-temporarily-amid-regional-security-concerns-1.500803327",
+      "item_id": "bf1549a0a1af75fb1b087cead851c1cd4895c360"
+    },
+    "ab3fe52b334d5fea0a9aa0fb7906384cea84d692": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "gargash uae stands united behind its leadership 45m ago 2 m read",
+      "url": "https://gulfnews.com/uae/government/gargash-iran-is-deepening-its-own-crisis-with-renewed-attacks-on-uae-arab-states-1.500803300",
+      "item_id": "4055c895d1a15b8d93bf574a30a34d51bef4f378"
+    },
+    "1d2b2273675a21ebc5aa324171277106b523fe4b": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "pakistan embassy issues uae advisory as expats injured 1h ago 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/pakistan-embassy-in-uae-issues-safety-advisory-pakistani-nationals-among-injured-in-dubai-1.500803276",
+      "item_id": "bb93999a2d81d81ecb2d53254a543ddb4d40fc46"
+    },
+    "669e799df6dcca8041fccc4680ed9395e2124362": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "air india cancels 33 flights including dubai services 1h ago 3 m read",
+      "url": "https://gulfnews.com/business/aviation/air-india-cancels-33-flights-including-six-dubai-services-diverts-19-as-iran-war-escalates-1.500803268",
+      "item_id": "509850fd0587cc88050c98477c73e69aaa411450"
+    },
+    "73f99a4d4693735d8049e61714444dd32b884702": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "indians nepalis pakistanis hurt in dubai 12 injured 1h ago 2 m read",
+      "url": "https://gulfnews.com/uae/dubai/dubai-incident-one-indian-killed-12-injured-including-indian-nepalese-and-pakistani-nationals-1.500803251",
+      "item_id": "58c1f5f24fde85b5367b6c1b55fe61ea65e8a770"
+    },
+    "ecf9dc290189ee19ef46f3d7212bfe0b7832c55b": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "british embassy issues guidance for uk citizens in uae 1h ago 4 m read",
+      "url": "https://gulfnews.com/uae/uae-intercepts-threats-british-embassy-issues-safety-advice-for-uk-citizens-1.500803230",
+      "item_id": "d725c620e962bd4451bbf7a1387e2101e5df5275"
+    },
+    "0618431c6bc38e2a611dd37aee3228dbd8445208": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "how the uae s emergency alert system works 1h ago 3 m read",
+      "url": "https://gulfnews.com/living-in-uae/safety-security/uae-emergency-alerts-how-warning-system-works-1.500485778",
+      "item_id": "f074507dd36b117f4f42c75a4da79947606c0bcd"
+    },
+    "d2680f7773be4f5f0528d08a1fb41021985a6448": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "philippine missions in uae remind ofws to stay informed 2h ago 2 m read",
+      "url": "https://gulfnews.com/uae/philippine-missions-in-the-uae-remind-filipinos-to-prioritise-safety-stay-informed-1.500803202",
+      "item_id": "ac05d0c336f366ef0735591f3691d6b76f5de1a2"
+    },
+    "446ec7595d7acb4f942bccb3e54d9782f4a15684": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "indian dies in dubai modi urges calm india on alert 2h ago 2 m read",
+      "url": "https://gulfnews.com/uae/indian-national-dies-in-dubai-modi-urges-restraint-amid-west-asia-attacks-as-india-issues-uae-advisory-1.500803183",
+      "item_id": "82b65522099461268ab5d91c8ad3c6c0b73f7a54"
+    },
+    "3d7785848f29d2e1d4ec6a58af0c30789feb06b0": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "uae warns passengers of flight delays and disruptions 2h ago 1 m read",
+      "url": "https://gulfnews.com/business/aviation/uae-activates-aviation-emergency-plans-urges-passengers-to-check-flight-status-1.500803160",
+      "item_id": "4bd4765deddf0b5956353bfe370bee4d3afb8fb4"
+    },
+    "533b756208f4070aecbbbd6f92120ce78f4be9fc": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "abu dhabi airport urges passengers to check flights 2h ago 1 m read",
+      "url": "https://gulfnews.com/business/aviation/abu-dhabi-airport-urges-passengers-to-confirm-flight-status-before-heading-to-airport-1.500803171",
+      "item_id": "fd444d4eb9d38b971fa7226d9042ecba717c43c2"
+    },
+    "8fdaf78583ea2eea420f2c0daf77047c0003f595": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "gulf_news_uae",
+      "title_key": "update uae detects missile threat timeline of events on jan 2 5 m read",
+      "url": "https://gulfnews.com/uae/dubai/timeline-uae-detects-missile-threat-dubai-reports-death-flights-disrupted-1.500803094",
+      "item_id": "650cebdffb70169c9ebef0a07985a1f8388524be"
+    },
+    "bcf2e3a1af89f6b49d5bd149827b32563aff1880": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "zayed international airport urges passengers to check flight status before travelling",
+      "url": "https://whatson.ae/2027/01/zayed-international-airport-urges-passengers-to-check-flight-status-before-travelling",
+      "item_id": "20cf560cf31d603220111bbc867061b50eae6b5e"
+    },
+    "aa806a52b41e5d48224642414555b1f937c66f01": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "whatson_ae_feed",
+      "title_key": "january 2 2027 emirates issues urgent update for passengers flying out of dubai",
+      "url": "https://whatson.ae/2027/01/january-2-2027-emirates-issues-urgent-update-for-passengers-flying-out-of-dubai",
+      "item_id": "771c728adea8d254436bf16c509f29bca1401d68"
+    },
+    "de894dba4119c6a2fb4b227260351f4f81a96fbb": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "авиакомпания emirates обновила список отменённых рейсов",
+      "url": "https://t.me/uaegeneralnews/18607",
+      "item_id": "3890538d90e96d2a9986615ba7021f935af03acd"
+    },
+    "bf2884f51d286c332cf6b445e6a62ee2f7a81761": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "выпущены рекомендации для российских туристов в оаэ",
+      "url": "https://t.me/uaegeneralnews/18606",
+      "item_id": "6d32a565832958245b9b2c4ace4405bdcdfabe1d"
+    },
+    "d7ab4dd14873adfc960ad5d5b56469bf210030df": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "росавиация обновила рекомендации по полетам на ближний восток",
+      "url": "https://t.me/uaegeneralnews/18605",
+      "item_id": "bf5eeb2b8540f4a090b6c24f5e018823f3a58568"
+    },
+    "0c9cf6ea4ff82605b78b7530f94f030c1ce2cd45": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "выросло число пострадавших от падения обломков в дубае",
+      "url": "https://t.me/uaegeneralnews/18604",
+      "item_id": "5fbc2fbba7fd356541aae08ff274ae2ca00f8d95"
+    },
+    "0b9a0083f166eb8653caaf02a22591a9e3c63667": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в рф подсчитали число российских туристов в оаэ",
+      "url": "https://t.me/uaegeneralnews/18603",
+      "item_id": "2a3126fca245e6d659504a794043258767f51a0a"
+    },
+    "399ae7aa9f71f7bb13915b2300eb38db89b83da9": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "аэрофлот изменил маршруты рейсов между россией и оаэ",
+      "url": "https://t.me/uaegeneralnews/18602",
+      "item_id": "cd459b770d45620537157b15edaa7f7b8033d90f"
+    },
+    "7984e8eb0980200ad232c1b38d142d2fb66f4790": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "генконсульство россии в дубае дало рекомендации россиянам в оаэ",
+      "url": "https://t.me/uaegeneralnews/18601",
+      "item_id": "ff51477cede84310b22e9dd880cb20272e35e9dc"
+    },
+    "731b57324d466c48170cc6fcb71bbcb29611f221": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ продолжают поступать оповещения о ракетной опасности",
+      "url": "https://t.me/uaegeneralnews/18600",
+      "item_id": "09b4bcff8b912446ec173e038682b08a37958739"
+    },
+    "31a982a9ee691c149930caf69ba76bb6ca0b8c52": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в абу даби при падении обломков пострадал человек",
+      "url": "https://t.me/uaegeneralnews/18598",
+      "item_id": "d51283729db7f873c9fbd76ec99ae73a0f471186"
+    },
+    "b76283d1e74ce70f4a32670b5378ec290191b1c5": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "казахстанские авиакомпании отменили десять рейсов в оаэ и обратно",
+      "url": "https://t.me/uaegeneralnews/18597",
+      "item_id": "d6e74f480bc09a495a0860424f0a636bcc93239b"
+    },
+    "3a731a7286387d70256868cb4d2b8b20408fdfec": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ предупредили об ответственности за публикацию кадров работы пво",
+      "url": "https://t.me/uaegeneralnews/18596",
+      "item_id": "a014815b212a5d58a2c752f60fe991425a9081bb"
+    },
+    "1362f3c4361b15f7a23a1e9ba420e4e9e83af887": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "еще несколько стран обновили рекомендации по поездкам в оаэ",
+      "url": "https://t.me/uaegeneralnews/18595",
+      "item_id": "42c55820c138725cab8ba967ad2e64362b1decf6"
+    },
+    "8e1a1ab237c4e1d1055fbb0b6b66a39de49f62d2": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в аэропорту шарджи оаэ задерживают и отменяют рейсы",
+      "url": "https://t.me/uaegeneralnews/18594",
+      "item_id": "166657e798c1ed6c4d9f6f5b43c88564dacb78f8"
+    },
+    "2f7ccd98d3cef13eee85e4282da9de3016aea0ab": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в дубае при падении обломков ракеты погиб человек",
+      "url": "https://t.me/uaegeneralnews/18593",
+      "item_id": "666e6f8dc364c54e3d8966f4d5fba9c636c746dc"
+    },
+    "01125b87d3294f2aeeb783fcde5bf61d47300a64": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "сша рекомендовали своим гражданам отказаться от поездок в оаэ",
+      "url": "https://t.me/uaegeneralnews/18592",
+      "item_id": "989057f7a56db5a1ed45c6d34eb61442d77f1fe3"
+    },
+    "deb95d94ff50f2335c82c2a9feea8b5f23a6c5f0": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "emirates отменила рейсы из дубая в москву и санкт петербург",
+      "url": "https://t.me/uaegeneralnews/18591",
+      "item_id": "60c7f6689abcb80d5a9cd723680a329937d6876b"
+    },
+    "aefda2c628c549de6d1df51b2e148ae00cc12fdb": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "сбои в авиасообщении оаэ затронули россию и страны снг",
+      "url": "https://t.me/uaegeneralnews/18590",
+      "item_id": "7abf39255f854f089c72b47bf9111b851f6c920f"
+    },
+    "cd9b37ba73ae06abae12c04b164f678ae485f4eb": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ выпустили коллекционную серию марок",
+      "url": "https://t.me/uaegeneralnews/18589",
+      "item_id": "c58296af00be98a61bc1dc120d2dfbf2826d373e"
+    },
+    "d585e0e16786342d155fba963eda9afadaeaf1c1": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "объединенные арабские эмираты временно частично закрыли свое воздушное пространство в качестве исключительной меры",
+      "url": "https://t.me/uaegeneralnews/18588",
+      "item_id": "7317bed0723b3dc1aa8165f1e09a2cee6eaa521f"
+    },
+    "2d215efbf298cd2b9f29e3241635b889fb912d32": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в оаэ утром дважды объявляли ракетную опасность",
+      "url": "https://t.me/uaegeneralnews/18587",
+      "item_id": "7bdfa8d22991c332a3a9d06e3562963737bcacae"
+    },
+    "a41907a5a8f65fd59c1e72a6398e231cee59347e": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "в дубае ввели штрафы для пассажиров беспилотного транспорта",
+      "url": "https://t.me/uaegeneralnews/18586",
+      "item_id": "4e8e7fe9ca171197aa41f05bc833ad8889efe3bf"
+    },
+    "06df15b92c8a2d4b4bb93eabda0eeadf4c3b7a0c": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_uaegeneralnews",
+      "title_key": "аэропорт дубая встречает самый загруженный день",
+      "url": "https://t.me/uaegeneralnews/18585",
+      "item_id": "d8fdd3dc96bf3a74b5a82a72fa3630ba9e9a848f"
+    },
+    "2f9cdca6ac715108a50e83cfe4839e59e6e3266f": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в оаэ предупредили о рисках зимнего отдыха с детьми",
+      "url": "https://t.me/russianemiratesnews/29424",
+      "item_id": "19587e24f464c5140e255ceca25c19c091a70432"
+    },
+    "a8d673b41141b08ef612cef9ae21016da056cb84": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "расходы на видеоигры в оаэ достигли двухлетнего максимума",
+      "url": "https://t.me/russianemiratesnews/29423",
+      "item_id": "ff92fea3773a79e38ec510206ef2edd278ac46b8"
+    },
+    "a6965c84f96da6e434067a23b418852d78cd1ed9": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_russianemiratesnews",
+      "title_key": "в дубае сократили срок оформления виз инвесторов",
+      "url": "https://t.me/russianemiratesnews/29417",
+      "item_id": "518c84f46567ca5c3ad14fddc02f2ab51ec6f0ef"
+    },
+    "58cdadaf67bd8f22cdf98a39bdf04fa9691d63ae": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "генконсульство россии в дубае выпустило рекомендации для россиян находящихся в оаэ",
+      "url": "https://t.me/dubaimap/15319",
+      "item_id": "4dc74a5245dd3193cc35849da6effff3f68bfb96"
+    },
+    "02f8c80cd2a8845c664326d68b1e31151879f8be": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "emirates отменила рейсы из дубая в москву и петербург из за обострения конфликта на ближнем востоке",
+      "url": "https://t.me/dubaimap/15318",
+      "item_id": "7e896aa6405d9c886ae5c65e52ba4559e4156d6f"
+    },
+    "402ed0f96158e00941c9a1549c3b0b786f0496a6": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaimap",
+      "title_key": "после новогодних торжеств в дубае собрали 120 тонн мусора",
+      "url": "https://t.me/dubaimap/15317",
+      "item_id": "f2f4414022636f31145f73683e4a31b4a6c3baf5"
+    },
+    "f6aa4b0df7ae07f47dc20d0bd1d0e71c9bee8236": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_burjuyinvest",
+      "title_key": "сегодня проснулись ночью от воздушной тревоги",
+      "url": "https://t.me/burjuyinvest/5972",
+      "item_id": "9d3a13e2f608ac9aa69af8e2248de9255ca276b0"
+    },
+    "58c46346ddb902aad51219a2ab6638575d9e1240": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_kstati_dubai",
+      "title_key": "в дубае новая волна иранских атак",
+      "url": "https://t.me/kstati_dubai/3101",
+      "item_id": "37e2be679a75be06bfaff5f399e5e557ae11d02b"
+    },
+    "9453a3c85eb036d8d2f7bc80fb5f75a39605b9b1": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_zdorovo",
+      "title_key": "около 9 утра в дубае слышали звуки работы пво авиакомпании предупреждают об изменениях в расписании вылетов",
+      "url": "https://t.me/dubai_zdorovo/7337",
+      "item_id": "007fcfeed4a3989d3a4691c801933b32fe85e5b9"
+    },
+    "37a4121f87be7e7a468f92a1e34e9a361f56c038": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_zdorovo",
+      "title_key": "под утро в дубае и абу даби объявляли ракетную тревогу что произошло",
+      "url": "https://t.me/dubai_zdorovo/7336",
+      "item_id": "a4199bb9e195513c24f0068b9cbb5ce91da584a8"
+    },
+    "d9196d750948aca29610a06f2cbfe919db85d130": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "звук взрыва раздался около побережья фуджейры власти 9 й раз сообщают о работе пво",
+      "url": "https://t.me/dubai_media/6335",
+      "item_id": "9efa33a96423a578ee57dbee72013cd7c23a3947"
+    },
+    "d18b55485a0d689fc1945e6d9401c470feac5bdc": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "жителей оаэ призвали не снимать и не публиковать фото и видео работы пво перехвата ракет и последствий падения",
+      "url": "https://t.me/dubai_media/6334",
+      "item_id": "e1065e70ce27994374b86dc265434a426c76dab3"
+    },
+    "49e3932b02a3a58ab5c97ad599270bcaa87ef31f": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в дубае один человек погиб ещё двое пострадали из за падения обломков бпла обломки дрона упали на здание в районе",
+      "url": "https://t.me/dubai_media/6333",
+      "item_id": "e1ed711f6d9ca4e6d49c2c7f49b1ae5b6285f7f3"
+    },
+    "bdf492189a8fde2de203f0e8fd0fd7a19cf515c9": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "трамп заявил что новая операция против ирана будет вдвое мощнее предыдущей начатой в конце февраля по его словам",
+      "url": "https://t.me/dubai_media/6332",
+      "item_id": "5c635e4fad196c60d7490151a1a280667a5ea609"
+    },
+    "60ac7a3640d6cd14602d0c2bfc7c5be33edf4f02": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "трамп заявил что новая операция против ирана будет вдвое мощнее предыдущей начатой в конце февраля",
+      "url": "https://t.me/dubai_media/6331",
+      "item_id": "01a710574176285c029a6c007e7a0e84c05ce73f"
+    },
+    "1f955d5856201c3c0714f803a13bc119bed064df": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "жители дубая получили экстренные оповещения о ракетной угрозе власти рекомендуют укрыться в безопасном помещении",
+      "url": "https://t.me/dubai_media/6330",
+      "item_id": "2afcd083b93da0e683d564af1796263b25eb6c30"
+    },
+    "376e0ee226ee493970d9c4c1d5f514aa5725670e": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "жители дубая получили экстренные оповещения о ракетной угрозе",
+      "url": "https://t.me/dubai_media/6329",
+      "item_id": "0b4b861b979b95ddc98349e71683aa6e17ae7358"
+    },
+    "aa143402f4a2573a9d648c039818b4770c5d9bd6": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "снова звуки взрывов в дубае работает система пво",
+      "url": "https://t.me/dubai_media/6328",
+      "item_id": "3264f750ea1fbd241f72226eb5d64196fd62f110"
+    },
+    "5f36abfd0da015528d7204ba84b954faad7dc90e": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в абу даби обломки бпла упали на офисное здание в районе sweihan пострадал один человек",
+      "url": "https://t.me/dubai_media/6327",
+      "item_id": "1c481c6866f9257f472820f0f8f8ba959f9b42cd"
+    },
+    "52fef7a08e804521b6457606909e08e1813ec4a4": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "воздушное пространство оаэ частично закрыли ориентировочно до вечера 9 января тасс",
+      "url": "https://t.me/dubai_media/6326",
+      "item_id": "212cacb5d5d19aaa6515cab71b270df721c56bf2"
+    },
+    "7820e0539165723b31a0a4e74e9231e49e0068e8": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в дубае снова работает пво из за ракетной угрозы слышны взрывы",
+      "url": "https://t.me/dubai_media/6325",
+      "item_id": "1400cd3f5876f279ed338b1e15c30b4a422e416b"
+    },
+    "274cbe1d47677ebf62b9f84b5e546ecfdfbef3ad": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в дубае один человек погиб ещё двое пострадали из за падения обломков бпла",
+      "url": "https://t.me/dubai_media/6324",
+      "item_id": "b65af2e919f29d5bffbdbaf02fcd53bd5e59e648"
+    },
+    "88058287c3d5b6406967b812039a43dac62b6b60": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "часть рейсов между оаэ и россией задержали отменили и перенаправили на фоне обострения конфликта",
+      "url": "https://t.me/dubai_media/6323",
+      "item_id": "890be49c0f6973524ed9fe9524773224c7b5a365"
+    },
+    "883a359d10c11de1085a61cee73cc1ff73605590": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "emirates временно приостановила регистрацию на все рейсы из дубая на фоне опасности",
+      "url": "https://t.me/dubai_media/6322",
+      "item_id": "754c802e9fb143b2d88d58b1575ba1a01dacbe58"
+    },
+    "09fdb424ee06854e972823edbd05f298f5949ded": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "повторная ракетная тревога 05 44 в связи с текущей обстановкой и возможной угрозой ракетного удара немедленно",
+      "url": "https://t.me/dubai_media/6321",
+      "item_id": "070ec43ee3dd65e34862334f71f5a6eb77743780"
+    },
+    "4fc20b4fdad5c08d9e4163fe92d17ea1a52dd5cd": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "повторная ракетная тревога 05 44",
+      "url": "https://t.me/dubai_media/6320",
+      "item_id": "53b739bbe9408b5a7d04a8aa6920405acd6f4d60"
+    },
+    "1b4c3c9f5d2f0a2c968193e327e51ee55af8ca56": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "отбой тревоги сообщение мвд оаэ",
+      "url": "https://t.me/dubai_media/6319",
+      "item_id": "59ff8dd88c88eb1017d7565a8a9a7941b2f5da66"
+    },
+    "5cc99865acd82013056766a9b58c845098b2a2c0": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в дубае прогремело несколько взрывов the new york times",
+      "url": "https://t.me/dubai_media/6318",
+      "item_id": "5cf6d0f91559abc04bb27b87b6a9fa341f3601b6"
+    },
+    "a49ea6991c8cb90847004782e2f5ff4d1b129a0c": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "экстренное оповещение мвд оаэ",
+      "url": "https://t.me/dubai_media/6317",
+      "item_id": "66333413472bdf88671eedabae1c0bdeaf41dff7"
+    },
+    "da98e0d2bcbdc0644c129bc13ff9c3db2c58d233": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubai_media",
+      "title_key": "в абу даби запустили самый продолжительный в истории салют он длился 70 минут",
+      "url": "https://t.me/dubai_media/6312",
+      "item_id": "12e5a71d3bea921802a2403d06e6b4b0bfa39a9f"
+    },
+    "e08daf2ff96207cbcbeafa67a4c962455806fa5c": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "концерт канье уэста в абу даби пока официально не отменён",
+      "url": "https://t.me/dubaihighlights/6730",
+      "item_id": "01dd161c03f1d9655ce47c74b0f444bf5e923232"
+    },
+    "9f60f7397592ea17b175bd3e9ec214aeebfd6f41": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "генконсульство россии в дубае выпустило памятку для туристов",
+      "url": "https://t.me/dubaihighlights/6728",
+      "item_id": "e4829895d4f673c0bb561fe0f84db8004e173572"
+    },
+    "83e5d269454598dda48588aade5607c1f5bbffa6": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "дональд трамп заявил что новая военная операция против ирана будет вдвое мощнее предыдущей начатой в конце",
+      "url": "https://t.me/dubaihighlights/6727",
+      "item_id": "80a79eb0f8d7956775bf6fcd5010fb399fd962ff"
+    },
+    "251b67dd4416a5fe330f824a3b5d1d542f4a64eb": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "ситуация в аэропортах оаэ дубай dxb и dwc часть рейсов задержана или отменена emirates временно приостановила",
+      "url": "https://t.me/dubaihighlights/6726",
+      "item_id": "c7c6a5664a753c86d46bf0182a67b0dc7d892701"
+    },
+    "a94ae9990f91d6ea2b7f9f68f599decaf04df93d": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "снова поступают экстренные предупреждения",
+      "url": "https://t.me/dubaihighlights/6725",
+      "item_id": "cd131e7f9c5977828cc0be665e913f3e03778614"
+    },
+    "c88d0ea809b20c4be1593b4b3518d0902c16886d": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "утром 2 января на фоне нового обострения ситуации на ближнем востоке в оаэ ввели временные ограничения на",
+      "url": "https://t.me/dubaihighlights/6724",
+      "item_id": "535b161aea25c77ded42617318f06aa48c2645be"
+    },
+    "b4feeb9d958f28562d169e7187ef9cf47facfeac": {
+      "first_seen_at": "2027-01-02T09:53:57.722335+00:00",
+      "source_id": "tg_dubaihighlights",
+      "title_key": "минобороны оаэ выпустило официальное предупреждение",
+      "url": "https://t.me/dubaihighlights/6723",
+      "item_id": "c121b1936d5321e11546a29f3f85e54a40fe9e6a"
     }
   }
 }
